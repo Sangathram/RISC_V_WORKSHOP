@@ -1,0 +1,8 @@
+COMBINATIONAL CALCULATOR
+
+ OP | OPERATION      | IN1 | IN2 | OUT | HEX
+--------------------------------------------
+ 00 | Addition       |  20 |   5 |  25 | 19
+ 01 | Subtraction    |  20 |   5 |  15 | 0F
+ 10 | Multiplication |  20 |   5 | 100 | 64
+ 11 | Division       |  20 |   5 |   4 | 04

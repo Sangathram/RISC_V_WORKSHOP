@@ -1,0 +1,17 @@
+4-BIT UP-DOWN COUNTER
+
+RESET | UP | PREVIOUS | NEXT
+------------------------------
+  1   | X  |   Any    |  0
+  0   | 1  |    0     |  1
+  0   | 1  |    1     |  2
+  0   | 1  |    2     |  3
+  0   | 0  |    3     |  2
+  0   | 0  |    2     |  1
+  0   | 0  |    1     |  0
+  0   | 1  |   15     |  0
+  0   | 0  |    0     | 15
+
+UP = 1 : Increment
+UP = 0 : Decrement
+RESET  : Clear counter

@@ -1,0 +1,9 @@
+8-BIT VECTOR MULTIPLEXER
+
+SEL | IN1 | IN2 | OUT | BINARY
+--------------------------------
+ 0  |  40 |  50 |  50 | 00110010
+ 1  |  40 |  50 |  40 | 00101000
+
+SEL = 0 : Select IN2
+SEL = 1 : Select IN1
