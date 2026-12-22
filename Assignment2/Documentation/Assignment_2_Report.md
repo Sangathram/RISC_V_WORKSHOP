@@ -231,3 +231,42 @@ valid control and pipeline signal propagation.
 2. Faculty clarification on five-digit ID selection.
 3. Makerchip IDE: https://makerchip.com/
 4. TL-Verilog: https://tl-x.org/
+
+
+## Additional Makerchip Simulation Evidence
+
+### 1. TL-Verilog Design and Pipeline Architecture
+
+![Makerchip Design Architecture](../screenshots/05_Makerchip_Design_Architecture.png)
+
+The Makerchip editor and architecture diagram
+demonstrate the implementation of the two-stage
+arithmetic pipeline.
+
+- @0: Input initialization and valid generation.
+- @1: Subtraction and operand forwarding.
+- @2: Multiplication and output validation.
+
+### 2. Arithmetic and Waveform Verification
+
+![Makerchip Waveform Verification](../screenshots/06_Makerchip_Waveform_Verification.png)
+
+The simulation waveform demonstrates the
+intermediate subtraction result of 0x2E (46)
+and final multiplication result of 0x8A (138).
+
+The alternating valid signals demonstrate
+transaction validity and pipeline propagation.
+
+### 3. Internal Signal and Data Flow Analysis
+
+![Makerchip Signal Analysis](../screenshots/07_Makerchip_Signal_Analysis.png)
+
+The NAV-TLV view highlights the difference signal
+and its corresponding waveform.
+
+The subtraction output of 46 is forwarded
+to the multiplication stage, producing the
+expected result of 138.
+
+The output is meaningful only when valid_out = 1.

@@ -96,7 +96,10 @@ of 138, with alternating valid signals.
     |   |-- 01_Pipeline_Architecture.png
     |   |-- 02_Simulation_Waveform.png
     |   |-- 03_Simulation_Log.png
-    |   `-- 04_TL_Verilog_Source.png
+    |   |-- 04_TL_Verilog_Source.png
+    |   |-- 05_Makerchip_Design_Architecture.png
+    |   |-- 06_Makerchip_Waveform_Verification.png
+    |   `-- 07_Makerchip_Signal_Analysis.png
     |-- Documentation/
     |   |-- Assignment_2_Report.md
     |   |-- Student_ID_Derivation.md
@@ -142,3 +145,42 @@ with alternate-cycle valid control.
 **Submitted by B. Sangathram**
 
 **25EG504H03 | ECE | Anurag University**
+
+
+## Additional Makerchip Simulation Evidence
+
+### 1. TL-Verilog Design and Pipeline Architecture
+
+![Makerchip Design Architecture](screenshots/05_Makerchip_Design_Architecture.png)
+
+The Makerchip editor and architecture diagram
+demonstrate the implementation of the two-stage
+arithmetic pipeline.
+
+- @0: Input initialization and valid generation.
+- @1: Subtraction and operand forwarding.
+- @2: Multiplication and output validation.
+
+### 2. Arithmetic and Waveform Verification
+
+![Makerchip Waveform Verification](screenshots/06_Makerchip_Waveform_Verification.png)
+
+The simulation waveform demonstrates the
+intermediate subtraction result of 0x2E (46)
+and final multiplication result of 0x8A (138).
+
+The alternating valid signals demonstrate
+transaction validity and pipeline propagation.
+
+### 3. Internal Signal and Data Flow Analysis
+
+![Makerchip Signal Analysis](screenshots/07_Makerchip_Signal_Analysis.png)
+
+The NAV-TLV view highlights the difference signal
+and its corresponding waveform.
+
+The subtraction output of 46 is forwarded
+to the multiplication stage, producing the
+expected result of 138.
+
+The output is meaningful only when valid_out = 1.
