@@ -1,3 +1,4 @@
 # Day 3 — Pipelined Logic — Makerchip project URLs
 https://makerchip.com/v244/ide/~0n5fqclW/p-0WOcy0  // 12_Pipelined_Arithmetic
 https://makerchip.com/v244/ide/~0n5fqclW/p-024cEO  // 13_Pipelined_Error_Conditions
+https://makerchip.com/v244/ide/~0n5fqclW/p-04mc7o  // 14_Two_Cycle_Calculator
