@@ -2,6 +2,8 @@
 
 Day 3 is organized into combinational, sequential, pipelined and validity-based logic. All eighteen practicals in this Day 3 plan have a TL-Verilog source, PNG/TXT truth or state table, supplied Makerchip diagram, waveform and project URL.
 
+**Combined workshop report:** [PDF](../Documentation/RISC_V_Workshop_Report.pdf) · [Editable Markdown technical report](../Documentation/RISC_V_Workshop_Report.md).
+
 ## Sections
 
 | Section | Practicals | Documentation |
@@ -62,3 +64,7 @@ Each section contains its own programs, project shortcuts, truth tables, diagram
 4. Compare with the theoretical truth/state table and section-specific simulation observations.
 
 All 18 practicals in the agreed plan are documented. The diagrams and waveforms are supplied Makerchip captures; truth/state and calculation tables are theoretical. Saved project URLs are participant-supplied and their future accessibility depends on Makerchip. Separate source-editor and simulation-log captures were not collected; the demonstrations use cycle-count completion rather than independent exhaustive assertions.
+
+## Wrap-up and next step
+
+The bonus introduction to hierarchy explains nested design scopes and replicated structures. No additional practical was reported for the wrap-up. The 18 practicals are documented; completion of the course-platform closer is not independently verified. Day 4 is the next study topic.

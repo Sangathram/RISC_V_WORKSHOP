@@ -64,9 +64,22 @@ This repository documents the RISC-V workshop, including ISA, GNU toolchain, Spi
 
 ![Day 3 Counter Waveform](Day_3/Sequential_Logic/screenshots/waveforms/08_Up_Down_Counter_Waveform.png)
 
-## Day 1–2 Workshop Report
+## Workshop Report — Day 1 to Day 3
 
-[Download Workshop Report](Documentation/RISC_V_Workshop_Report.pdf)
+The updated **43-page technical report** brings together Day 1 ISA and toolchain work, Day 2 ABI and PicoRV32 RTL verification, and all 18 Day 3 TL-Verilog practicals with Makerchip diagrams, waveforms and linked truth/state tables.
+
+- [Combined Workshop Report (PDF)](Documentation/RISC_V_Workshop_Report.pdf)
+- [Editable Technical Report (Markdown)](Documentation/RISC_V_Workshop_Report.md)
+- [Documentation Index](Documentation/README.md)
+
+| Day | Topic | Documentation status |
+| --- | --- | --- |
+| 1 | RISC-V ISA and GNU toolchain | Documented |
+| 2 | ABI and RTL verification | Documented; recorded PicoRV32 result: 45, PASS |
+| 3 | Digital logic with TL-Verilog and Makerchip | All 18 practicals documented |
+| 4 | Next workshop topics | Not started |
+
+Day 3 captures support visual waveform comparisons with theoretical truth/state tables; they are not independent exhaustive assertion-based tests.
 
 ## Learning Outcomes
 
