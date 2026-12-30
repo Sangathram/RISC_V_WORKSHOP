@@ -29,7 +29,7 @@ This folder records the TL-Verilog exercises, Makerchip simulations, and verific
 
 ## Makerchip project URLs
 
-The [topic-wise URL list](makerchip_urls/makerchip_url.txt) records the saved simulation project for each exercise. Individual `.url` shortcuts will be added after their exact Makerchip URLs are confirmed.
+The [topic-wise URL list](makerchip_urls/makerchip_url.txt) records the saved simulation project for each exercise. Individual `.url` shortcut templates are present for all eight existing exercises. Their `URL=` fields remain blank until the exact saved project URLs are confirmed.
 
 ## Evidence naming convention
 
