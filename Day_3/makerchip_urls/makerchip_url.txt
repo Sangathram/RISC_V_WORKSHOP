@@ -4,7 +4,7 @@
 
 https://makerchip.com/v244/ide/~0n5fqclW/p-0Aqcrk  // 01_Logic_Gates
 https://makerchip.com/v244/ide/~0n5fqclW/p-0BocPw  // 02_Vector_Addition
-PENDING  // 03_Single_Bit_MUX
+https://makerchip.com/v244/ide/~0n5fqclW/p-0DNcj8  // 03_Single_Bit_MUX
 PENDING  // 04_Vector_MUX
 PENDING  // 05_Half_Adder
 PENDING  // 06_Full_Adder
