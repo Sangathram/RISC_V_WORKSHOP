@@ -10,9 +10,7 @@
 
 ## Introduction
 
-This repository documents the two-day RISC-V
-workshop covering ISA, GNU toolchain, Spike simulation,
-ABI and basic RTL verification.
+This repository documents the RISC-V workshop, including ISA, GNU toolchain, Spike simulation, ABI, basic RTL verification, and Day 3 digital design using TL-Verilog and Makerchip.
 
 ## Software Tools
 
@@ -23,6 +21,7 @@ ABI and basic RTL verification.
 - Spike ISA Simulator
 - Icarus Verilog
 - PicoRV32
+- Makerchip (TL-Verilog)
 - Git and GitHub
 
 ## Day 1 - RISC-V ISA and GNU Toolchain
@@ -49,7 +48,19 @@ ABI and basic RTL verification.
 
 ![Day 2 Simulation](Day_2/screenshots/05_CPU_Verification.png)
 
-## Complete Workshop Report
+## Day 3 - Digital Logic and TL-Verilog
+
+- Logic gates and vector arithmetic
+- Single-bit and vector multiplexers
+- Half and full adders
+- Combinational calculator
+- Sequential up/down counter
+
+[View Day 3 Documentation](Day_3/README.md) · [Makerchip Projects](Day_3/makerchip_urls/README.md) · [Simulation Results](Day_3/results/Day_3_Simulation_Results.md)
+
+![Day 3 Counter Waveform](Day_3/screenshots/waveforms/08_Up_Down_Counter_Waveform.png)
+
+## Day 1–2 Workshop Report
 
 [Download Workshop Report](Documentation/RISC_V_Workshop_Report.pdf)
 
@@ -60,6 +71,8 @@ ABI and basic RTL verification.
 - Analyzing assembly instructions
 - Understanding ABI and register usage
 - Performing basic CPU RTL simulation
+- Designing combinational and sequential logic using TL-Verilog
+- Interpreting circuit diagrams and simulation waveforms in Makerchip
 
 ## References
 

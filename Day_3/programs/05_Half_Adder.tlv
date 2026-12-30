@@ -1,6 +1,6 @@
-\m4_TLV_version 1d: tl-x.org
+\m5_TLV_version 1d: tl-x.org
 \SV
-   m4_makerchip_module
+   m5_makerchip_module
 \TLV
    $a = *cyc_cnt[1];
    $b = *cyc_cnt[0];

@@ -2,9 +2,9 @@
 
 [Master URL list](makerchip_url.txt)
 
-The following Windows Internet Shortcut templates are tracked for the eight existing Day 3 exercises. Pending shortcuts have a blank `URL=` until the exact saved Makerchip project link is supplied; pending templates are not working links. The master list records the same status.
+All eight exercises have individual Windows Internet Shortcuts with the corresponding saved Makerchip project URL. The master list contains the same links.
 
-| Topic | Shortcut template | Status |
+| Topic | Shortcut | Project link |
 | --- | --- | --- |
 | 01 Logic Gates | [01_Logic_Gates_Makerchip.url](01_Logic_Gates_Makerchip.url) | [Project](https://makerchip.com/v244/ide/~0n5fqclW/p-0Aqcrk) — URL supplied |
 | 02 Vector Addition | [02_Vector_Addition_Makerchip.url](02_Vector_Addition_Makerchip.url) | [Project](https://makerchip.com/v244/ide/~0n5fqclW/p-0BocPw) — URL supplied |
@@ -13,6 +13,6 @@ The following Windows Internet Shortcut templates are tracked for the eight exis
 | 05 Half Adder | [05_Half_Adder_Makerchip.url](05_Half_Adder_Makerchip.url) | [Project](https://makerchip.com/v244/ide/~0n5fqclW/p-0GncL1) — URL supplied |
 | 06 Full Adder | [06_Full_Adder_Makerchip.url](06_Full_Adder_Makerchip.url) | [Project](https://makerchip.com/v244/ide/~0n5fqclW/p-0JDcQ8) — URL supplied |
 | 07 Combinational Calculator | [07_Combinational_Calculator_Makerchip.url](07_Combinational_Calculator_Makerchip.url) | [Project](https://makerchip.com/v244/ide/~0n5fqclW/p-0L6cYN) — URL supplied |
-| 08 Up Down Counter | [08_Up_Down_Counter_Makerchip.url](08_Up_Down_Counter_Makerchip.url) | Pending actual URL |
+| 08 Up Down Counter | [08_Up_Down_Counter_Makerchip.url](08_Up_Down_Counter_Makerchip.url) | [Project](https://makerchip.com/v244/ide/~0n5fqclW/p-0MDc66) — URL supplied |
 
-After saving each simulation, replace that topic's blank `URL=` with its saved Makerchip project URL and update the master list. Never substitute a generic website URL or another exercise's project.
+Open the project links directly in Makerchip or download the corresponding shortcut. These links were supplied by the participant; continued access depends on Makerchip's sharing and availability.
