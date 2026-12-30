@@ -5,6 +5,7 @@ This folder records the TL-Verilog exercises, Makerchip simulations, and verific
 ## Folder structure
 
 - `programs/` — TL-Verilog source code
+- [`makerchip_urls/`](makerchip_urls/) — saved Makerchip project links and topic-wise URL index
 - `screenshots/truth_table/` — existing truth tables (PNG and text)
 - `screenshots/diagrams/` — circuit diagrams from Makerchip
 - `screenshots/waveforms/` — simulation waveforms from Makerchip
@@ -25,6 +26,10 @@ This folder records the TL-Verilog exercises, Makerchip simulations, and verific
 | 06 | Full Adder | [TLV](programs/06_Full_Adder.tlv) | [PNG](screenshots/truth_table/06_Full_Adder_Truth_Table.png) · [TXT](screenshots/truth_table/06_Full_Adder_Truth_Table.txt) | Pending capture and verification |
 | 07 | Combinational Calculator | [TLV](programs/07_Combinational_Calculator.tlv) | [PNG](screenshots/truth_table/07_Combinational_Calculator_Truth_Table.png) · [TXT](screenshots/truth_table/07_Combinational_Calculator_Truth_Table.txt) | Pending capture and verification |
 | 08 | Up/Down Counter | [TLV](programs/08_Up_Down_Counter.tlv) | [PNG](screenshots/truth_table/08_Up_Down_Counter_Truth_Table.png) · [TXT](screenshots/truth_table/08_Up_Down_Counter_Truth_Table.txt) | Pending capture and verification |
+
+## Makerchip project URLs
+
+The [topic-wise URL list](makerchip_urls/makerchip_url.txt) records the saved simulation project for each exercise. Individual `.url` shortcuts will be added after their exact Makerchip URLs are confirmed.
 
 ## Evidence naming convention
 

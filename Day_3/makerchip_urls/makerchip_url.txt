@@ -1,0 +1,12 @@
+# Day 3 — Makerchip project URLs
+# Each line will contain a saved project URL and topic name.
+# PENDING means a topic-specific Makerchip link has not been confirmed.
+
+PENDING  // 01_Logic_Gates
+PENDING  // 02_Vector_Addition
+PENDING  // 03_Single_Bit_MUX
+PENDING  // 04_Vector_MUX
+PENDING  // 05_Half_Adder
+PENDING  // 06_Full_Adder
+PENDING  // 07_Combinational_Calculator
+PENDING  // 08_Up_Down_Counter
