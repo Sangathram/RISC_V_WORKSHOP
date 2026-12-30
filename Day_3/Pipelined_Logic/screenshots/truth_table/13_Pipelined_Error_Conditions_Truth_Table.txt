@@ -1,0 +1,14 @@
+13 Pipelined Error Conditions — Expected Truth Table
+@1: overflow = sum[4]; div_zero = (B == 0)
+@2: error = overflow OR div_zero; quotient = 0 if divisor is zero.
+
+Overflow | Div_zero | Error | Stimulus coverage
+---------|----------|-------|-------------------------------
+    0    |    0     |   0   | Reachable: A=2, B=10
+    0    |    1     |   1   | Reachable: A=3, B=0
+    1    |    0     |   1   | Reachable: A=6, B=10
+    1    |    1     |   1   | Not reachable in this stimulus
+
+General theoretical OR truth table. With unsigned 4-bit inputs and B=0,
+A+B cannot exceed 15, so simultaneous assertion is not exercised.
+Flags are aligned by pipeline stage, not by unshifted time columns.
