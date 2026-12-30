@@ -1,0 +1,22 @@
+18 Calculator with Single-Value Memory — Expected State Transition Table
+Operand 1 = Out(n-2); operand 2 = 2; memory feedback = Mem(n-2).
+Reset initializes output to 10 and memory to 0. Valid transactions update
+the calculator; invalid transactions retain their own delayed stream.
+
+Reset | Valid | Opcode | Operation       | Prev out | Prev mem | New out | New mem
+------|-------|--------|-----------------|----------|----------|---------|--------
+  1   |   0   | XXX    | Initialize      | Any      | Any      | 10      | 0
+  0   |   0   | XXX    | Hold stream     | 10       | 0        | 10      | 0
+  0   |   1   | 000    | Add             | 10       | 0        | 12      | 0
+  0   |   1   | 001    | Subtract        | 12       | 0        | 10      | 0
+  0   |   1   | 010    | Multiply        | 10       | 0        | 20      | 0
+  0   |   1   | 011    | Divide          | 20       | 0        | 10      | 0
+  0   |   1   | 100    | Store           | 10       | 0        | 10      | 10
+  0   |   1   | 101    | Add after store | 10       | 10       | 12      | 10
+  0   |   1   | 110    | Recall          | 12       | 10       | 10      | 10
+  0   |   1   | 111    | Hold            | 10       | 10       | 10      | 10
+
+All examples use decimal values. These theoretical transitions illustrate
+one valid calculation stream, not a cycle-for-cycle simulator log.
+The custom opcode 101 intentionally changes the result after memory store
+so recall can be demonstrated. Invalid cycles are not meaningful results.

@@ -2,3 +2,4 @@
 https://makerchip.com/v244/ide/~0n5fqclW/p-0rZcDY  // 15_Validity_Based_Logic
 https://makerchip.com/v244/ide/~0n5fqclW/p-0vqcy9  // 16_Validity_Total_Distance
 https://makerchip.com/v244/ide/~0n5fqclW/p-0w9cR6  // 17_Two_Cycle_Calculator_With_Validity
+https://makerchip.com/v244/ide/~0n5fqclW/p-0xqcQ3  // 18_Calculator_Single_Value_Memory

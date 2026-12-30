@@ -1,6 +1,6 @@
 # Day 3 — Digital Logic with TL-Verilog
 
-Day 3 is organized into combinational, sequential, pipelined and validity-based logic. All seventeen documented practicals have a TL-Verilog source, PNG/TXT truth or state table, supplied Makerchip diagram, waveform and project URL.
+Day 3 is organized into combinational, sequential, pipelined and validity-based logic. All eighteen practicals in this Day 3 plan have a TL-Verilog source, PNG/TXT truth or state table, supplied Makerchip diagram, waveform and project URL.
 
 ## Sections
 
@@ -9,9 +9,9 @@ Day 3 is organized into combinational, sequential, pipelined and validity-based 
 | [Combinational Logic](Combinational_Logic/) | 01–07: Logic gates, vector addition, single-bit MUX, vector MUX, half adder, full adder, calculator | [Overview](Combinational_Logic/README.md) · [Makerchip URLs](Combinational_Logic/makerchip_urls/README.md) · [Notes](Combinational_Logic/notes/Combinational_Logic_Notes.md) · [Results](Combinational_Logic/results/Combinational_Logic_Results.md) |
 | [Sequential Logic](Sequential_Logic/) | 08–11: Up/down counter, D flip-flop, accumulator, sequential calculator | [Overview](Sequential_Logic/README.md) · [Makerchip URLs](Sequential_Logic/makerchip_urls/README.md) · [Notes](Sequential_Logic/notes/Sequential_Logic_Notes.md) · [Results](Sequential_Logic/results/Sequential_Logic_Results.md) |
 | [Pipelined Logic](Pipelined_Logic/) | 12–14: Pipelined arithmetic, error conditions, two-cycle calculator | [Overview](Pipelined_Logic/README.md) · [Makerchip URLs](Pipelined_Logic/makerchip_urls/README.md) · [Notes](Pipelined_Logic/notes/Pipelined_Logic_Notes.md) · [Results](Pipelined_Logic/results/Pipelined_Logic_Results.md) |
-| [Validity](Validity/) | 15–17: Validity-based logic, total distance, two-cycle calculator with validity; upcoming: single-value memory | [Overview](Validity/README.md) · [Makerchip URLs](Validity/makerchip_urls/README.md) · [Notes](Validity/notes/Validity_Notes.md) · [Results](Validity/results/Validity_Results.md) |
+| [Validity](Validity/) | 15–18: Validity-based logic, total distance, two-cycle calculator with validity, single-value memory | [Overview](Validity/README.md) · [Makerchip URLs](Validity/makerchip_urls/README.md) · [Notes](Validity/notes/Validity_Notes.md) · [Results](Validity/results/Validity_Results.md) |
 
-## All existing practicals
+## All 18 practicals
 
 | No. | Topic | Source | Truth/state table | Simulation evidence |
 | --- | --- | --- | --- | --- |
@@ -32,5 +32,33 @@ Day 3 is organized into combinational, sequential, pipelined and validity-based 
 | 15 | Validity-Based Logic | [TLV](Validity/programs/15_Validity_Based_Logic.tlv) | [PNG](Validity/screenshots/truth_table/15_Validity_Based_Logic_Truth_Table.png) · [TXT](Validity/screenshots/truth_table/15_Validity_Based_Logic_Truth_Table.txt) | [Diagram](Validity/screenshots/diagrams/15_Validity_Based_Logic_Diagram.png) · [Waveform](Validity/screenshots/waveforms/15_Validity_Based_Logic_Waveform.png) · [Makerchip project](https://makerchip.com/v244/ide/~0n5fqclW/p-0rZcDY) |
 | 16 | Validity-Based Total Distance | [TLV](Validity/programs/16_Validity_Total_Distance.tlv) | [PNG](Validity/screenshots/truth_table/16_Validity_Total_Distance_Truth_Table.png) · [TXT](Validity/screenshots/truth_table/16_Validity_Total_Distance_Truth_Table.txt) | [Diagram](Validity/screenshots/diagrams/16_Validity_Total_Distance_Diagram.png) · [Waveform](Validity/screenshots/waveforms/16_Validity_Total_Distance_Waveform.png) · [Makerchip project](https://makerchip.com/v244/ide/~0n5fqclW/p-0vqcy9) |
 | 17 | Two-Cycle Calculator with Validity | [TLV](Validity/programs/17_Two_Cycle_Calculator_With_Validity.tlv) | [PNG](Validity/screenshots/truth_table/17_Two_Cycle_Calculator_With_Validity_Truth_Table.png) · [TXT](Validity/screenshots/truth_table/17_Two_Cycle_Calculator_With_Validity_Truth_Table.txt) | [Diagram](Validity/screenshots/diagrams/17_Two_Cycle_Calculator_With_Validity_Diagram.png) · [Waveform](Validity/screenshots/waveforms/17_Two_Cycle_Calculator_With_Validity_Waveform.png) · [Makerchip project](https://makerchip.com/v244/ide/~0n5fqclW/p-0w9cR6) |
+| 18 | Calculator with Single-Value Memory | [TLV](Validity/programs/18_Calculator_Single_Value_Memory.tlv) | [PNG](Validity/screenshots/truth_table/18_Calculator_Single_Value_Memory_Truth_Table.png) · [TXT](Validity/screenshots/truth_table/18_Calculator_Single_Value_Memory_Truth_Table.txt) | [Diagram](Validity/screenshots/diagrams/18_Calculator_Single_Value_Memory_Diagram.png) · [Waveform](Validity/screenshots/waveforms/18_Calculator_Single_Value_Memory_Waveform.png) · [Makerchip project](https://makerchip.com/v244/ide/~0n5fqclW/p-0xqcQ3) |
 
 Each section contains its own programs, project shortcuts, truth tables, diagrams, waveforms, notes and results. Source-code editor and simulation-log screenshots are reserved for future actual captures. The supplied waveforms support visual observations, not an exhaustive automated PASS result.
+
+## Documentation summary
+
+| Section | Programs | Makerchip shortcuts | Truth/state table files | Diagrams | Waveforms |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Combinational Logic | 7 | 7 | 14 | 7 | 7 |
+| Sequential Logic | 4 | 4 | 8 | 4 | 4 |
+| Pipelined Logic | 3 | 3 | 6 | 3 | 3 |
+| Validity | 4 | 4 | 8 | 4 | 4 |
+| **Total** | **18** | **18** | **36** | **18** | **18** |
+
+## Learning outcomes
+
+- Implement Boolean gates, vector arithmetic, multiplexers and adders.
+- Design resettable counters, flip-flops, accumulators and sequential arithmetic.
+- Partition arithmetic into pipeline stages and align operands and error flags.
+- Use conditional validity, controlled state updates, two-cycle feedback, and memory storage and recall.
+- Interpret Makerchip dataflow diagrams and hexadecimal waveforms and compare them with theoretical truth/state tables.
+
+## Reproduce a practical
+
+1. Open the topic's TL-Verilog program or supplied Makerchip project link.
+2. Compile and simulate in Makerchip.
+3. Inspect the diagram and waveform; align signals by their pipeline stages.
+4. Compare with the theoretical truth/state table and section-specific simulation observations.
+
+All 18 practicals in the agreed plan are documented. The diagrams and waveforms are supplied Makerchip captures; truth/state and calculation tables are theoretical. Saved project URLs are participant-supplied and their future accessibility depends on Makerchip. Separate source-editor and simulation-log captures were not collected; the demonstrations use cycle-count completion rather than independent exhaustive assertions.

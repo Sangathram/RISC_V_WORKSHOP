@@ -54,9 +54,13 @@ This repository documents the RISC-V workshop, including ISA, GNU toolchain, Spi
 - Single-bit and vector multiplexers
 - Half and full adders
 - Combinational calculator
-- Sequential up/down counter
+- Sequential up/down counter, D flip-flop, accumulator and calculator
+- Pipelined arithmetic, error detection and two-cycle calculator
+- Validity-based computation, controlled feedback, memory store and recall
 
-[View Day 3 Documentation](Day_3/README.md) · [Combinational Logic](Day_3/Combinational_Logic/README.md) · [Sequential Logic](Day_3/Sequential_Logic/README.md)
+**Day 3: 18 practicals documented across four sections.**
+
+[View Day 3 Documentation](Day_3/README.md) · [Combinational Logic](Day_3/Combinational_Logic/README.md) · [Sequential Logic](Day_3/Sequential_Logic/README.md) · [Pipelined Logic](Day_3/Pipelined_Logic/README.md) · [Validity](Day_3/Validity/README.md)
 
 ![Day 3 Counter Waveform](Day_3/Sequential_Logic/screenshots/waveforms/08_Up_Down_Counter_Waveform.png)
 
@@ -73,6 +77,7 @@ This repository documents the RISC-V workshop, including ISA, GNU toolchain, Spi
 - Performing basic CPU RTL simulation
 - Designing combinational and sequential logic using TL-Verilog
 - Interpreting circuit diagrams and simulation waveforms in Makerchip
+- Understanding pipeline stage alignment, validity and state/memory feedback
 
 ## References
 
