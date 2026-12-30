@@ -1,0 +1,16 @@
+15 Validity-Based Logic — Expected Validity / Calculation Table
+@0 valid = !reset AND A[0]; B = 5.
+@1 sum = A+B when the aligned valid is asserted.
+
+Reset | @0 A | @0 B | @0 Valid | @1 Sum (next cycle)
+------|------|------|----------|---------------------
+  1   | Any  |  5   |    0     | Not valid
+  0   |  1   |  5   |    1     | 6
+  0   |  2   |  5   |    0     | Not valid
+  0   |  3   |  5   |    1     | 8
+  0   |  4   |  5   |    0     | Not valid
+  0   |  5   |  5   |    1     | 10
+  0   |  6   |  5   |    0     | Not valid
+
+Theoretical expected values. Invalid-cycle sum is not meaningful even
+if the simulator displays zero. Align @0 inputs with @1 result.

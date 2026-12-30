@@ -1,6 +1,6 @@
 # Day 3 — Digital Logic with TL-Verilog
 
-Day 3 is organized into combinational, sequential, pipelined and validity-based logic. All fourteen documented practicals have a TL-Verilog source, PNG/TXT truth or state table, supplied Makerchip diagram, waveform and project URL.
+Day 3 is organized into combinational, sequential, pipelined and validity-based logic. All fifteen documented practicals have a TL-Verilog source, PNG/TXT truth or state table, supplied Makerchip diagram, waveform and project URL.
 
 ## Sections
 
@@ -9,7 +9,7 @@ Day 3 is organized into combinational, sequential, pipelined and validity-based 
 | [Combinational Logic](Combinational_Logic/) | 01–07: Logic gates, vector addition, single-bit MUX, vector MUX, half adder, full adder, calculator | [Overview](Combinational_Logic/README.md) · [Makerchip URLs](Combinational_Logic/makerchip_urls/README.md) · [Notes](Combinational_Logic/notes/Combinational_Logic_Notes.md) · [Results](Combinational_Logic/results/Combinational_Logic_Results.md) |
 | [Sequential Logic](Sequential_Logic/) | 08–11: Up/down counter, D flip-flop, accumulator, sequential calculator | [Overview](Sequential_Logic/README.md) · [Makerchip URLs](Sequential_Logic/makerchip_urls/README.md) · [Notes](Sequential_Logic/notes/Sequential_Logic_Notes.md) · [Results](Sequential_Logic/results/Sequential_Logic_Results.md) |
 | [Pipelined Logic](Pipelined_Logic/) | 12–14: Pipelined arithmetic, error conditions, two-cycle calculator | [Overview](Pipelined_Logic/README.md) · [Makerchip URLs](Pipelined_Logic/makerchip_urls/README.md) · [Notes](Pipelined_Logic/notes/Pipelined_Logic_Notes.md) · [Results](Pipelined_Logic/results/Pipelined_Logic_Results.md) |
-| [Validity](Validity/) | Upcoming: validity-based logic and calculator designs | [Overview](Validity/README.md) |
+| [Validity](Validity/) | 15: Validity-based logic; upcoming: validity computation and calculator designs | [Overview](Validity/README.md) · [Makerchip URLs](Validity/makerchip_urls/README.md) · [Notes](Validity/notes/Validity_Notes.md) · [Results](Validity/results/Validity_Results.md) |
 
 ## All existing practicals
 
@@ -29,5 +29,6 @@ Day 3 is organized into combinational, sequential, pipelined and validity-based 
 | 12 | Pipelined Arithmetic | [TLV](Pipelined_Logic/programs/12_Pipelined_Arithmetic.tlv) | [PNG](Pipelined_Logic/screenshots/truth_table/12_Pipelined_Arithmetic_Truth_Table.png) · [TXT](Pipelined_Logic/screenshots/truth_table/12_Pipelined_Arithmetic_Truth_Table.txt) | [Diagram](Pipelined_Logic/screenshots/diagrams/12_Pipelined_Arithmetic_Diagram.png) · [Waveform](Pipelined_Logic/screenshots/waveforms/12_Pipelined_Arithmetic_Waveform.png) · [Makerchip project](https://makerchip.com/v244/ide/~0n5fqclW/p-0WOcy0) |
 | 13 | Pipelined Error Conditions | [TLV](Pipelined_Logic/programs/13_Pipelined_Error_Conditions.tlv) | [PNG](Pipelined_Logic/screenshots/truth_table/13_Pipelined_Error_Conditions_Truth_Table.png) · [TXT](Pipelined_Logic/screenshots/truth_table/13_Pipelined_Error_Conditions_Truth_Table.txt) | [Diagram](Pipelined_Logic/screenshots/diagrams/13_Pipelined_Error_Conditions_Diagram.png) · [Waveform](Pipelined_Logic/screenshots/waveforms/13_Pipelined_Error_Conditions_Waveform.png) · [Makerchip project](https://makerchip.com/v244/ide/~0n5fqclW/p-024cEO) |
 | 14 | Two-Cycle Calculator | [TLV](Pipelined_Logic/programs/14_Two_Cycle_Calculator.tlv) | [PNG](Pipelined_Logic/screenshots/truth_table/14_Two_Cycle_Calculator_Truth_Table.png) · [TXT](Pipelined_Logic/screenshots/truth_table/14_Two_Cycle_Calculator_Truth_Table.txt) | [Diagram](Pipelined_Logic/screenshots/diagrams/14_Two_Cycle_Calculator_Diagram.png) · [Waveform](Pipelined_Logic/screenshots/waveforms/14_Two_Cycle_Calculator_Waveform.png) · [Makerchip project](https://makerchip.com/v244/ide/~0n5fqclW/p-04mc7o) |
+| 15 | Validity-Based Logic | [TLV](Validity/programs/15_Validity_Based_Logic.tlv) | [PNG](Validity/screenshots/truth_table/15_Validity_Based_Logic_Truth_Table.png) · [TXT](Validity/screenshots/truth_table/15_Validity_Based_Logic_Truth_Table.txt) | [Diagram](Validity/screenshots/diagrams/15_Validity_Based_Logic_Diagram.png) · [Waveform](Validity/screenshots/waveforms/15_Validity_Based_Logic_Waveform.png) · [Makerchip project](https://makerchip.com/v244/ide/~0n5fqclW/p-0rZcDY) |
 
 Each section contains its own programs, project shortcuts, truth tables, diagrams, waveforms, notes and results. Source-code editor and simulation-log screenshots are reserved for future actual captures. The supplied waveforms support visual observations, not an exhaustive automated PASS result.

@@ -2,6 +2,22 @@
 
 [Back to Day 3](../README.md)
 
-Planned practicals: validity-based logic and computation, two-cycle calculator with validity, and calculator with single-value memory.
+This section introduces validity-qualified data, pipeline alignment and conditional state updates.
 
-**Status:** Upcoming. Programs, supplied Makerchip URLs, theoretical truth/state tables, original diagram and waveform captures, notes, and simulation observations will be added as each exercise is performed. No simulation evidence is claimed yet.
+## Practicals
+
+| No. | Topic | Source | Truth/state table | Simulation evidence |
+| --- | --- | --- | --- | --- |
+| 15 | Validity-Based Logic | [TLV](programs/15_Validity_Based_Logic.tlv) | [PNG](screenshots/truth_table/15_Validity_Based_Logic_Truth_Table.png) · [TXT](screenshots/truth_table/15_Validity_Based_Logic_Truth_Table.txt) | [Diagram](screenshots/diagrams/15_Validity_Based_Logic_Diagram.png) · [Waveform](screenshots/waveforms/15_Validity_Based_Logic_Waveform.png) · [Makerchip project](https://makerchip.com/v244/ide/~0n5fqclW/p-0rZcDY) |
+
+## Folder structure
+
+- [Programs](programs/)
+- [Makerchip project links](makerchip_urls/README.md)
+- [Truth/state tables](screenshots/truth_table/)
+- [Diagrams](screenshots/diagrams/)
+- [Waveforms](screenshots/waveforms/)
+- [Learning notes](notes/Validity_Notes.md)
+- [Simulation observations](results/Validity_Results.md)
+
+Lab 15 is documented. Validity-based computation, two-cycle calculator with validity and single-value memory are upcoming. Source editor and simulation log screenshot folders remain reserved for actual captures.
