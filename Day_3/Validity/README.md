@@ -9,6 +9,7 @@ This section introduces validity-qualified data, pipeline alignment and conditio
 | No. | Topic | Source | Truth/state table | Simulation evidence |
 | --- | --- | --- | --- | --- |
 | 15 | Validity-Based Logic | [TLV](programs/15_Validity_Based_Logic.tlv) | [PNG](screenshots/truth_table/15_Validity_Based_Logic_Truth_Table.png) · [TXT](screenshots/truth_table/15_Validity_Based_Logic_Truth_Table.txt) | [Diagram](screenshots/diagrams/15_Validity_Based_Logic_Diagram.png) · [Waveform](screenshots/waveforms/15_Validity_Based_Logic_Waveform.png) · [Makerchip project](https://makerchip.com/v244/ide/~0n5fqclW/p-0rZcDY) |
+| 16 | Validity-Based Total Distance | [TLV](programs/16_Validity_Total_Distance.tlv) | [PNG](screenshots/truth_table/16_Validity_Total_Distance_Truth_Table.png) · [TXT](screenshots/truth_table/16_Validity_Total_Distance_Truth_Table.txt) | [Diagram](screenshots/diagrams/16_Validity_Total_Distance_Diagram.png) · [Waveform](screenshots/waveforms/16_Validity_Total_Distance_Waveform.png) · [Makerchip project](https://makerchip.com/v244/ide/~0n5fqclW/p-0vqcy9) |
 
 ## Folder structure
 
@@ -20,4 +21,4 @@ This section introduces validity-qualified data, pipeline alignment and conditio
 - [Learning notes](notes/Validity_Notes.md)
 - [Simulation observations](results/Validity_Results.md)
 
-Lab 15 is documented. Validity-based computation, two-cycle calculator with validity and single-value memory are upcoming. Source editor and simulation log screenshot folders remain reserved for actual captures.
+Labs 15–16 are documented. The two-cycle calculator with validity and single-value memory are upcoming. Source editor and simulation log screenshot folders remain reserved for actual captures.

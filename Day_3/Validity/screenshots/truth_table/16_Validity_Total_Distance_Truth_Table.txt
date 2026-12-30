@@ -1,0 +1,16 @@
+16 Validity-Based Total Distance — Expected State Transition Table
+Distance = speed * time = 4 * 2 = 8
+Reset clears total. Valid increments total by 8; invalid holds previous total.
+
+Reset | Valid | Distance | Previous total | New total (dec / hex)
+------|-------|----------|----------------|----------------------
+  1   |   0   |    8     | Any            | 0 / 0x0
+  0   |   1   |    8     | 0              | 8 / 0x8
+  0   |   0   |    8     | 8              | 8 / 0x8
+  0   |   1   |    8     | 8              | 16 / 0x10
+  0   |   0   |    8     | 16             | 16 / 0x10
+  0   |   1   |    8     | 16             | 24 / 0x18
+  0   |   0   |    8     | 24             | 24 / 0x18
+
+Theoretical example transitions. Compare @0 valid with @1 total one cycle
+later. Values represent unsigned arithmetic; total is 32 bits wide.

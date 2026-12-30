@@ -1,2 +1,3 @@
 # Day 3 — Validity — Makerchip project URLs
 https://makerchip.com/v244/ide/~0n5fqclW/p-0rZcDY  // 15_Validity_Based_Logic
+https://makerchip.com/v244/ide/~0n5fqclW/p-0vqcy9  // 16_Validity_Total_Distance
