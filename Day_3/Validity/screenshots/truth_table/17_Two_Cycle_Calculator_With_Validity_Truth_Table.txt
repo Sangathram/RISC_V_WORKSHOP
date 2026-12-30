@@ -1,0 +1,17 @@
+17 Two-Cycle Calculator with Validity — Expected State Transitions
+Operand 1 = Out(n-2); operand 2 = 2.
+Reset initializes the output to 10. Invalid transactions hold their own
+two-cycle-delayed output. The @2 valid_out signal qualifies the output.
+
+Reset | Valid | Opcode | Out(n-2) | Operation   | Out(n)
+------|-------|--------|----------|-------------|-------
+  1   |   0   | XX     | Any      | Initialize  | 10
+  0   |   0   | XX     | 10       | Hold stream | 10
+  0   |   1   | 00     | 10       | Add         | 12
+  0   |   1   | 01     | 12       | Subtract    | 10
+  0   |   1   | 10     | 10       | Multiply    | 20
+  0   |   1   | 11     | 20       | Divide      | 10
+
+Illustrative theoretical decimal values, not a raw simulator transcription.
+The valid and invalid feedback streams are interleaved; an invalid output
+is not necessarily equal to the immediately preceding valid output.

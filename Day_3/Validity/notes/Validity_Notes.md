@@ -8,6 +8,7 @@ Understand validity-qualified computation and how control signals travel with th
 | --- | --- | --- |
 | 15 Validity-Based Logic | Conditional validity | @0 valid = !reset AND A[0]; @1 sum = A+B for valid transactions |
 | 16 Validity-Based Total Distance | Conditional accumulation | distance = speed × time; reset → 0; valid → previous total + distance; invalid → previous total |
+| 17 Two-Cycle Calculator with Validity | Aligned validity and two-cycle feedback | @0 valid and opcode; @1 arithmetic; @2 valid_out, selected result, conditional update |
 
 - The `?$valid` construct identifies the logic whose result is meaningful only for valid transactions.
 - Validity must be aligned with the associated data at the receiving stage. An input at @0 produces a corresponding result at @1 one cycle later.
@@ -15,3 +16,4 @@ Understand validity-qualified computation and how control signals travel with th
 - Validity can enable clock-gating optimizations where appropriate; this demonstration does not establish measured power savings or physical clock-gating implementation.
 - Compare the supplied [diagram](../screenshots/diagrams/15_Validity_Based_Logic_Diagram.png), [waveform](../screenshots/waveforms/15_Validity_Based_Logic_Waveform.png) and theoretical [calculation table](../screenshots/truth_table/15_Validity_Based_Logic_Truth_Table.txt).
 - Lab 16 uses an explicit state-update enable: the aligned valid condition controls whether the distance is added to the previous total or the previous total is retained. Reset takes priority. The @2 register shown in the diagram provides feedback from the previous @1 total.
+- Lab 17 qualifies the selected result at @2 with `$valid_out`. When reset is inactive, valid transactions update one feedback stream and invalid transactions hold their own `>>2$out` value. The diagram's @3 and @4 registers support delayed feedback references rather than new arithmetic stages.
