@@ -1,0 +1,9 @@
+# Makerchip project links — Sequential Logic
+
+[Master URL list](makerchip_url.txt)
+
+| Topic | Shortcut | Project link |
+| --- | --- | --- |
+| 08 Up Down Counter | [08_Up_Down_Counter_Makerchip.url](08_Up_Down_Counter_Makerchip.url) | [Project](https://makerchip.com/v244/ide/~0n5fqclW/p-0MDc66) — URL supplied |
+
+The project links were supplied by the participant. Continued access depends on Makerchip's sharing and availability.

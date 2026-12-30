@@ -56,9 +56,9 @@ This repository documents the RISC-V workshop, including ISA, GNU toolchain, Spi
 - Combinational calculator
 - Sequential up/down counter
 
-[View Day 3 Documentation](Day_3/README.md) · [Makerchip Projects](Day_3/makerchip_urls/README.md) · [Simulation Results](Day_3/results/Day_3_Simulation_Results.md)
+[View Day 3 Documentation](Day_3/README.md) · [Combinational Logic](Day_3/Combinational_Logic/README.md) · [Sequential Logic](Day_3/Sequential_Logic/README.md)
 
-![Day 3 Counter Waveform](Day_3/screenshots/waveforms/08_Up_Down_Counter_Waveform.png)
+![Day 3 Counter Waveform](Day_3/Sequential_Logic/screenshots/waveforms/08_Up_Down_Counter_Waveform.png)
 
 ## Day 1–2 Workshop Report
 

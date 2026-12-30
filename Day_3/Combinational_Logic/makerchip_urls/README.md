@@ -1,8 +1,6 @@
-# Makerchip project links
+# Makerchip project links — Combinational Logic
 
 [Master URL list](makerchip_url.txt)
-
-All eight exercises have individual Windows Internet Shortcuts with the corresponding saved Makerchip project URL. The master list contains the same links.
 
 | Topic | Shortcut | Project link |
 | --- | --- | --- |
@@ -13,6 +11,5 @@ All eight exercises have individual Windows Internet Shortcuts with the correspo
 | 05 Half Adder | [05_Half_Adder_Makerchip.url](05_Half_Adder_Makerchip.url) | [Project](https://makerchip.com/v244/ide/~0n5fqclW/p-0GncL1) — URL supplied |
 | 06 Full Adder | [06_Full_Adder_Makerchip.url](06_Full_Adder_Makerchip.url) | [Project](https://makerchip.com/v244/ide/~0n5fqclW/p-0JDcQ8) — URL supplied |
 | 07 Combinational Calculator | [07_Combinational_Calculator_Makerchip.url](07_Combinational_Calculator_Makerchip.url) | [Project](https://makerchip.com/v244/ide/~0n5fqclW/p-0L6cYN) — URL supplied |
-| 08 Up Down Counter | [08_Up_Down_Counter_Makerchip.url](08_Up_Down_Counter_Makerchip.url) | [Project](https://makerchip.com/v244/ide/~0n5fqclW/p-0MDc66) — URL supplied |
 
-Open the project links directly in Makerchip or download the corresponding shortcut. These links were supplied by the participant; continued access depends on Makerchip's sharing and availability.
+The project links were supplied by the participant. Continued access depends on Makerchip's sharing and availability.
