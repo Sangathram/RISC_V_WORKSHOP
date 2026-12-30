@@ -10,7 +10,7 @@ The following Windows Internet Shortcut templates are tracked for the eight exis
 | 02 Vector Addition | [02_Vector_Addition_Makerchip.url](02_Vector_Addition_Makerchip.url) | [Project](https://makerchip.com/v244/ide/~0n5fqclW/p-0BocPw) — URL supplied |
 | 03 Single Bit MUX | [03_Single_Bit_MUX_Makerchip.url](03_Single_Bit_MUX_Makerchip.url) | [Project](https://makerchip.com/v244/ide/~0n5fqclW/p-0DNcj8) — URL supplied |
 | 04 Vector MUX | [04_Vector_MUX_Makerchip.url](04_Vector_MUX_Makerchip.url) | [Project](https://makerchip.com/v244/ide/~0n5fqclW/p-0EOc6J) — URL supplied |
-| 05 Half Adder | [05_Half_Adder_Makerchip.url](05_Half_Adder_Makerchip.url) | Pending actual URL |
+| 05 Half Adder | [05_Half_Adder_Makerchip.url](05_Half_Adder_Makerchip.url) | [Project](https://makerchip.com/v244/ide/~0n5fqclW/p-0GncL1) — URL supplied |
 | 06 Full Adder | [06_Full_Adder_Makerchip.url](06_Full_Adder_Makerchip.url) | Pending actual URL |
 | 07 Combinational Calculator | [07_Combinational_Calculator_Makerchip.url](07_Combinational_Calculator_Makerchip.url) | Pending actual URL |
 | 08 Up Down Counter | [08_Up_Down_Counter_Makerchip.url](08_Up_Down_Counter_Makerchip.url) | Pending actual URL |

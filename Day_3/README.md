@@ -22,14 +22,14 @@ This folder records the TL-Verilog exercises, Makerchip simulations, and verific
 | 02 | Vector Addition | [TLV](programs/02_Vector_Addition.tlv) | [PNG](screenshots/truth_table/02_Vector_Addition_Truth_Table.png) · [TXT](screenshots/truth_table/02_Vector_Addition_Truth_Table.txt) | [Diagram](screenshots/diagrams/02_Vector_Addition_Diagram.png) · [Waveform](screenshots/waveforms/02_Vector_Addition_Waveform.png) · [Makerchip project](https://makerchip.com/v244/ide/~0n5fqclW/p-0BocPw) |
 | 03 | Single-Bit MUX | [TLV](programs/03_Single_Bit_MUX.tlv) | [PNG](screenshots/truth_table/03_Single_Bit_MUX_Truth_Table.png) · [TXT](screenshots/truth_table/03_Single_Bit_MUX_Truth_Table.txt) | [Diagram](screenshots/diagrams/03_Single_Bit_MUX_Diagram.png) · [Waveform](screenshots/waveforms/03_Single_Bit_MUX_Waveform.png) · [Makerchip project](https://makerchip.com/v244/ide/~0n5fqclW/p-0DNcj8) |
 | 04 | Vector MUX | [TLV](programs/04_Vector_MUX.tlv) | [PNG](screenshots/truth_table/04_Vector_MUX_Truth_Table.png) · [TXT](screenshots/truth_table/04_Vector_MUX_Truth_Table.txt) | [Diagram](screenshots/diagrams/04_Vector_MUX_Diagram.png) · [Waveform](screenshots/waveforms/04_Vector_MUX_Waveform.png) · [Makerchip project](https://makerchip.com/v244/ide/~0n5fqclW/p-0EOc6J) |
-| 05 | Half Adder | [TLV](programs/05_Half_Adder.tlv) | [PNG](screenshots/truth_table/05_Half_Adder_Truth_Table.png) · [TXT](screenshots/truth_table/05_Half_Adder_Truth_Table.txt) | Pending capture and verification |
+| 05 | Half Adder | [TLV](programs/05_Half_Adder.tlv) | [PNG](screenshots/truth_table/05_Half_Adder_Truth_Table.png) · [TXT](screenshots/truth_table/05_Half_Adder_Truth_Table.txt) | [Diagram](screenshots/diagrams/05_Half_Adder_Diagram.png) · [Waveform](screenshots/waveforms/05_Half_Adder_Waveform.png) · [Makerchip project](https://makerchip.com/v244/ide/~0n5fqclW/p-0GncL1) |
 | 06 | Full Adder | [TLV](programs/06_Full_Adder.tlv) | [PNG](screenshots/truth_table/06_Full_Adder_Truth_Table.png) · [TXT](screenshots/truth_table/06_Full_Adder_Truth_Table.txt) | Pending capture and verification |
 | 07 | Combinational Calculator | [TLV](programs/07_Combinational_Calculator.tlv) | [PNG](screenshots/truth_table/07_Combinational_Calculator_Truth_Table.png) · [TXT](screenshots/truth_table/07_Combinational_Calculator_Truth_Table.txt) | Pending capture and verification |
 | 08 | Up/Down Counter | [TLV](programs/08_Up_Down_Counter.tlv) | [PNG](screenshots/truth_table/08_Up_Down_Counter_Truth_Table.png) · [TXT](screenshots/truth_table/08_Up_Down_Counter_Truth_Table.txt) | Pending capture and verification |
 
 ## Makerchip project URLs
 
-The [topic-wise URL list](makerchip_urls/makerchip_url.txt) records the saved simulation project for each exercise. Individual `.url` shortcut templates are present for all eight existing exercises. The first four project URLs have been supplied; other `URL=` fields remain blank until their exact saved project URLs are confirmed.
+The [topic-wise URL list](makerchip_urls/makerchip_url.txt) records the saved simulation project for each exercise. Individual `.url` shortcut templates are present for all eight existing exercises. The first five project URLs have been supplied; other `URL=` fields remain blank until their exact saved project URLs are confirmed.
 
 ## Evidence naming convention
 
@@ -40,4 +40,4 @@ For each topic, save actual Makerchip captures with matching numbering, for exam
 - `screenshots/source_code/01_Logic_Gates_Source.png`
 - `screenshots/simulation_logs/01_Logic_Gates_Log.png`
 
-The remaining screenshot folders contain `.gitkeep` files until evidence is captured. Practicals 01–04 have supplied Makerchip diagrams and waveforms; formal PASS results are not claimed from screenshots alone. Capture only actual results for subsequent exercises.
+The remaining screenshot folders contain `.gitkeep` files until evidence is captured. Practicals 01–05 have supplied Makerchip diagrams and waveforms; formal PASS results are not claimed from screenshots alone. Capture only actual results for subsequent exercises.
