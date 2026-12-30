@@ -7,7 +7,7 @@ The following Windows Internet Shortcut templates are tracked for the eight exis
 | Topic | Shortcut template | Status |
 | --- | --- | --- |
 | 01 Logic Gates | [01_Logic_Gates_Makerchip.url](01_Logic_Gates_Makerchip.url) | [Project](https://makerchip.com/v244/ide/~0n5fqclW/p-0Aqcrk) — URL supplied |
-| 02 Vector Addition | [02_Vector_Addition_Makerchip.url](02_Vector_Addition_Makerchip.url) | Pending actual URL |
+| 02 Vector Addition | [02_Vector_Addition_Makerchip.url](02_Vector_Addition_Makerchip.url) | [Project](https://makerchip.com/v244/ide/~0n5fqclW/p-0BocPw) — URL supplied |
 | 03 Single Bit MUX | [03_Single_Bit_MUX_Makerchip.url](03_Single_Bit_MUX_Makerchip.url) | Pending actual URL |
 | 04 Vector MUX | [04_Vector_MUX_Makerchip.url](04_Vector_MUX_Makerchip.url) | Pending actual URL |
 | 05 Half Adder | [05_Half_Adder_Makerchip.url](05_Half_Adder_Makerchip.url) | Pending actual URL |

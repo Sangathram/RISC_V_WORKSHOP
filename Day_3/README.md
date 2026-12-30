@@ -19,7 +19,7 @@ This folder records the TL-Verilog exercises, Makerchip simulations, and verific
 | No. | Topic | Source | Truth table | Simulation evidence |
 | --- | --- | --- | --- | --- |
 | 01 | Logic Gates | [TLV](programs/01_Logic_Gates.tlv) | [PNG](screenshots/truth_table/01_Logic_Gates_Truth_Table.png) · [TXT](screenshots/truth_table/01_Logic_Gates_Truth_Table.txt) | [Diagram](screenshots/diagrams/01_Logic_Gates_Diagram.png) · [Waveform](screenshots/waveforms/01_Logic_Gates_Waveform.png) (captures supplied) · [Makerchip project](https://makerchip.com/v244/ide/~0n5fqclW/p-0Aqcrk) |
-| 02 | Vector Addition | [TLV](programs/02_Vector_Addition.tlv) | [PNG](screenshots/truth_table/02_Vector_Addition_Truth_Table.png) · [TXT](screenshots/truth_table/02_Vector_Addition_Truth_Table.txt) | Pending capture and verification |
+| 02 | Vector Addition | [TLV](programs/02_Vector_Addition.tlv) | [PNG](screenshots/truth_table/02_Vector_Addition_Truth_Table.png) · [TXT](screenshots/truth_table/02_Vector_Addition_Truth_Table.txt) | [Diagram](screenshots/diagrams/02_Vector_Addition_Diagram.png) · [Waveform](screenshots/waveforms/02_Vector_Addition_Waveform.png) · [Makerchip project](https://makerchip.com/v244/ide/~0n5fqclW/p-0BocPw) |
 | 03 | Single-Bit MUX | [TLV](programs/03_Single_Bit_MUX.tlv) | [PNG](screenshots/truth_table/03_Single_Bit_MUX_Truth_Table.png) · [TXT](screenshots/truth_table/03_Single_Bit_MUX_Truth_Table.txt) | Pending capture and verification |
 | 04 | Vector MUX | [TLV](programs/04_Vector_MUX.tlv) | [PNG](screenshots/truth_table/04_Vector_MUX_Truth_Table.png) · [TXT](screenshots/truth_table/04_Vector_MUX_Truth_Table.txt) | Pending capture and verification |
 | 05 | Half Adder | [TLV](programs/05_Half_Adder.tlv) | [PNG](screenshots/truth_table/05_Half_Adder_Truth_Table.png) · [TXT](screenshots/truth_table/05_Half_Adder_Truth_Table.txt) | Pending capture and verification |
@@ -29,7 +29,7 @@ This folder records the TL-Verilog exercises, Makerchip simulations, and verific
 
 ## Makerchip project URLs
 
-The [topic-wise URL list](makerchip_urls/makerchip_url.txt) records the saved simulation project for each exercise. Individual `.url` shortcut templates are present for all eight existing exercises. The Logic Gates project URL has been supplied; other `URL=` fields remain blank until their exact saved project URLs are confirmed.
+The [topic-wise URL list](makerchip_urls/makerchip_url.txt) records the saved simulation project for each exercise. Individual `.url` shortcut templates are present for all eight existing exercises. The Logic Gates and Vector Addition project URLs have been supplied; other `URL=` fields remain blank until their exact saved project URLs are confirmed.
 
 ## Evidence naming convention
 
@@ -40,4 +40,4 @@ For each topic, save actual Makerchip captures with matching numbering, for exam
 - `screenshots/source_code/01_Logic_Gates_Source.png`
 - `screenshots/simulation_logs/01_Logic_Gates_Log.png`
 
-The remaining screenshot folders contain `.gitkeep` files until evidence is captured. Practical 01 has the supplied Makerchip diagram and waveform; formal PASS results are not claimed from screenshots alone. Capture only actual results for subsequent exercises.
+The remaining screenshot folders contain `.gitkeep` files until evidence is captured. Practicals 01 and 02 have supplied Makerchip diagrams and waveforms; formal PASS results are not claimed from screenshots alone. Capture only actual results for subsequent exercises.

@@ -3,7 +3,7 @@
 # PENDING means a topic-specific Makerchip link has not been confirmed.
 
 https://makerchip.com/v244/ide/~0n5fqclW/p-0Aqcrk  // 01_Logic_Gates
-PENDING  // 02_Vector_Addition
+https://makerchip.com/v244/ide/~0n5fqclW/p-0BocPw  // 02_Vector_Addition
 PENDING  // 03_Single_Bit_MUX
 PENDING  // 04_Vector_MUX
 PENDING  // 05_Half_Adder
