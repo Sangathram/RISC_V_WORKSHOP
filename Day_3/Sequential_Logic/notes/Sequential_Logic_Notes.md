@@ -2,7 +2,7 @@
 
 ## Objective
 
-Learn stateful design, reset, direction control and previous-cycle feedback using the TL-Verilog up/down counter, D flip-flop and accumulator.
+Learn stateful design, reset, direction control and previous-cycle feedback using the TL-Verilog up/down counter, D flip-flop, accumulator and sequential calculator.
 
 ## Practical concepts
 
@@ -11,6 +11,7 @@ Learn stateful design, reset, direction control and previous-cycle feedback usin
 | 08 Up/Down Counter | Sequential logic and feedback | reset → 0; up → previous count + 1; down → previous count - 1 (4-bit modulo 16) |
 | 09 D Flip-Flop | Data storage and reset | Q(t) = 0 if reset(t) = 1; otherwise Q(t) = D(t-1) |
 | 10 Accumulator | Running sum and state feedback | reset → 0; otherwise sum(t) = sum(t-1) + 3 (modulo 65536) |
+| 11 Sequential Calculator | Stateful arithmetic and operation selection | reset → 10; otherwise apply the selected operation to previous out and 2 |
 
 ## TL-Verilog concepts
 
@@ -23,6 +24,8 @@ Learn stateful design, reset, direction control and previous-cycle feedback usin
 - `>>1$d` accesses the preceding cycle's input. When reset is inactive, the D flip-flop output follows this delayed input; active-high reset forces the output to zero.
 
 - `>>1$sum` accesses the previous accumulated sum. With reset inactive the sum increases by the fixed input 3 every cycle, modulo 65536.
+
+- The sequential calculator uses `>>1$out` for operand 1, a constant operand 2, and an opcode to select arithmetic. Reset initializes the feedback state to 10.
 
 ## Workflow
 

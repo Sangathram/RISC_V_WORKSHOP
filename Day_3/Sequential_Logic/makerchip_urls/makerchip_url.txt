@@ -4,3 +4,4 @@
 https://makerchip.com/v244/ide/~0n5fqclW/p-0MDc66  // 08_Up_Down_Counter
 https://makerchip.com/v244/ide/~0n5fqclW/p-0Olc2Z  // 09_D_Flip_Flop
 https://makerchip.com/v244/ide/~0n5fqclW/p-0Pmc5o  // 10_Accumulator
+https://makerchip.com/v244/ide/~0n5fqclW/p-0QJcN9  // 11_Sequential_Calculator

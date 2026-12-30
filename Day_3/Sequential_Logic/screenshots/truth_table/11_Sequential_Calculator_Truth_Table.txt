@@ -1,0 +1,14 @@
+11 Sequential Calculator — Expected State Transition Table
+Operand 1 = previous 32-bit unsigned output; operand 2 = 2.
+Reset sets output to 10; otherwise opcode chooses arithmetic operation.
+
+Reset | Opcode | Operation  | Previous out  | Output (decimal / hex)
+------|--------|------------|---------------|-----------------------
+  1   | XX     | Initialize | Any           | 10 / 0xA
+  0   | 01     | Subtract   | 10            | 8  / 0x8
+  0   | 10     | Multiply   | 8             | 16 / 0x10
+  0   | 11     | Divide     | 16            | 8  / 0x8
+  0   | 00     | Add        | 8             | 10 / 0xA
+
+Example expected transitions (not a simulation log).
+Arithmetic is unsigned 32-bit; division is integer division.
