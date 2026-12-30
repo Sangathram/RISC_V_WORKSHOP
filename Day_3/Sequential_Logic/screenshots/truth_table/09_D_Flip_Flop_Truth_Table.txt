@@ -1,0 +1,13 @@
+09 D Flip-Flop — Truth / State Table
+Active-high reset; Q(t) = reset(t) ? 0 : D(t-1).
+
+Reset(t) | Previous D(t-1) | Current Q(t)
+---------|-----------------|-------------
+    0    |        0        |      0
+    0    |        1        |      1
+    1    |        0        |      0
+    1    |        1        |      0
+
+Expected behavior: reset forces Q to zero. With reset inactive,
+Q follows the previous cycle's D, giving a one-cycle delay.
+This is a theoretical state table, not measured simulation output.

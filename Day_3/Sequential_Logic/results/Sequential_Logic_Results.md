@@ -8,13 +8,14 @@
 | Practical | Expected behavior / visible waveform observation | Evidence |
 | --- | --- | --- |
 | 08 Up/Down Counter | Reset holds count at 0. The displayed sequence includes 1, 2, 3, 2, 1, 0, F, 0, 1, 2, 3 as direction changes. F represents 15, showing 4-bit underflow wraparound. | [Diagram](../screenshots/diagrams/08_Up_Down_Counter_Diagram.png) · [Waveform](../screenshots/waveforms/08_Up_Down_Counter_Waveform.png) |
+| 09 D Flip-Flop | With reset inactive, transitions of Q follow D by one cycle in the supplied waveform. Q is held at zero during reset. The diagram includes the delayed signal connection. | [Diagram](../screenshots/diagrams/09_D_Flip_Flop_Diagram.png) · [Waveform](../screenshots/waveforms/09_D_Flip_Flop_Waveform.png) |
 
 ## Documentation status
 
-The counter practical has a source file, PNG/TXT truth or state table, Makerchip diagram, waveform, and supplied saved project URL. See the [project index](../README.md).
+Both sequential practicals have a source file, PNG/TXT truth or state table, Makerchip diagram, waveform, and supplied saved project URL. See the [project index](../README.md).
 
 The visual observations are consistent with the intended logic in the examples. The existing testbench marks `*passed` based on the cycle count and sets `*failed` to zero; it does not compare every measured signal with an independent expected value. No formal assertion coverage or simulation-log PASS is claimed. Source editor screenshots and separate log screenshots have not been supplied.
 
 ## Conclusion
 
-The diagram and waveform document reset, state feedback, direction reversal and 4-bit counter wraparound.
+The diagram and waveform document reset, state feedback, direction reversal, 4-bit counter wraparound, and the D flip-flop's one-cycle data delay.

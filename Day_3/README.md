@@ -1,13 +1,13 @@
 # Day 3 — Digital Logic with TL-Verilog
 
-Day 3 is organized into combinational and sequential logic. All eight existing practicals have a TL-Verilog source, PNG/TXT truth or state table, supplied Makerchip diagram, waveform and project URL.
+Day 3 is organized into combinational and sequential logic. All nine documented practicals have a TL-Verilog source, PNG/TXT truth or state table, supplied Makerchip diagram, waveform and project URL.
 
 ## Sections
 
 | Section | Practicals | Documentation |
 | --- | --- | --- |
 | [Combinational Logic](Combinational_Logic/) | 01–07: Logic gates, vector addition, single-bit MUX, vector MUX, half adder, full adder, calculator | [Overview](Combinational_Logic/README.md) · [Makerchip URLs](Combinational_Logic/makerchip_urls/README.md) · [Notes](Combinational_Logic/notes/Combinational_Logic_Notes.md) · [Results](Combinational_Logic/results/Combinational_Logic_Results.md) |
-| [Sequential Logic](Sequential_Logic/) | 08: Up/down counter | [Overview](Sequential_Logic/README.md) · [Makerchip URLs](Sequential_Logic/makerchip_urls/README.md) · [Notes](Sequential_Logic/notes/Sequential_Logic_Notes.md) · [Results](Sequential_Logic/results/Sequential_Logic_Results.md) |
+| [Sequential Logic](Sequential_Logic/) | 08–09: Up/down counter, D flip-flop | [Overview](Sequential_Logic/README.md) · [Makerchip URLs](Sequential_Logic/makerchip_urls/README.md) · [Notes](Sequential_Logic/notes/Sequential_Logic_Notes.md) · [Results](Sequential_Logic/results/Sequential_Logic_Results.md) |
 
 ## All existing practicals
 
@@ -21,5 +21,6 @@ Day 3 is organized into combinational and sequential logic. All eight existing p
 | 06 | Full Adder | [TLV](Combinational_Logic/programs/06_Full_Adder.tlv) | [PNG](Combinational_Logic/screenshots/truth_table/06_Full_Adder_Truth_Table.png) · [TXT](Combinational_Logic/screenshots/truth_table/06_Full_Adder_Truth_Table.txt) | [Diagram](Combinational_Logic/screenshots/diagrams/06_Full_Adder_Diagram.png) · [Waveform](Combinational_Logic/screenshots/waveforms/06_Full_Adder_Waveform.png) · [Makerchip project](https://makerchip.com/v244/ide/~0n5fqclW/p-0JDcQ8) |
 | 07 | Combinational Calculator | [TLV](Combinational_Logic/programs/07_Combinational_Calculator.tlv) | [PNG](Combinational_Logic/screenshots/truth_table/07_Combinational_Calculator_Truth_Table.png) · [TXT](Combinational_Logic/screenshots/truth_table/07_Combinational_Calculator_Truth_Table.txt) | [Diagram](Combinational_Logic/screenshots/diagrams/07_Combinational_Calculator_Diagram.png) · [Waveform](Combinational_Logic/screenshots/waveforms/07_Combinational_Calculator_Waveform.png) · [Makerchip project](https://makerchip.com/v244/ide/~0n5fqclW/p-0L6cYN) |
 | 08 | Up/Down Counter | [TLV](Sequential_Logic/programs/08_Up_Down_Counter.tlv) | [PNG](Sequential_Logic/screenshots/truth_table/08_Up_Down_Counter_Truth_Table.png) · [TXT](Sequential_Logic/screenshots/truth_table/08_Up_Down_Counter_Truth_Table.txt) | [Diagram](Sequential_Logic/screenshots/diagrams/08_Up_Down_Counter_Diagram.png) · [Waveform](Sequential_Logic/screenshots/waveforms/08_Up_Down_Counter_Waveform.png) · [Makerchip project](https://makerchip.com/v244/ide/~0n5fqclW/p-0MDc66) |
+| 09 | D Flip-Flop | [TLV](Sequential_Logic/programs/09_D_Flip_Flop.tlv) | [PNG](Sequential_Logic/screenshots/truth_table/09_D_Flip_Flop_Truth_Table.png) · [TXT](Sequential_Logic/screenshots/truth_table/09_D_Flip_Flop_Truth_Table.txt) | [Diagram](Sequential_Logic/screenshots/diagrams/09_D_Flip_Flop_Diagram.png) · [Waveform](Sequential_Logic/screenshots/waveforms/09_D_Flip_Flop_Waveform.png) · [Makerchip project](https://makerchip.com/v244/ide/~0n5fqclW/p-0Olc2Z) |
 
 Each section contains its own programs, project shortcuts, truth tables, diagrams, waveforms, notes and results. Source-code editor and simulation-log screenshots are reserved for future actual captures. The supplied waveforms support visual observations, not an exhaustive automated PASS result.

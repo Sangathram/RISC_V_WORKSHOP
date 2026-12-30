@@ -2,13 +2,14 @@
 
 [Back to Day 3](../README.md)
 
-This section introduces stateful digital design in TL-Verilog. The up/down counter uses reset, direction control and previous-cycle feedback.
+This section introduces stateful digital design in TL-Verilog. The up/down counter uses reset, direction control and previous-cycle feedback; the D flip-flop introduces one-cycle data storage.
 
 ## Practicals
 
 | No. | Topic | Source | Truth/state table | Simulation evidence |
 | --- | --- | --- | --- | --- |
 | 08 | Up/Down Counter | [TLV](programs/08_Up_Down_Counter.tlv) | [PNG](screenshots/truth_table/08_Up_Down_Counter_Truth_Table.png) · [TXT](screenshots/truth_table/08_Up_Down_Counter_Truth_Table.txt) | [Diagram](screenshots/diagrams/08_Up_Down_Counter_Diagram.png) · [Waveform](screenshots/waveforms/08_Up_Down_Counter_Waveform.png) · [Makerchip project](https://makerchip.com/v244/ide/~0n5fqclW/p-0MDc66) |
+| 09 | D Flip-Flop | [TLV](programs/09_D_Flip_Flop.tlv) | [PNG](screenshots/truth_table/09_D_Flip_Flop_Truth_Table.png) · [TXT](screenshots/truth_table/09_D_Flip_Flop_Truth_Table.txt) | [Diagram](screenshots/diagrams/09_D_Flip_Flop_Diagram.png) · [Waveform](screenshots/waveforms/09_D_Flip_Flop_Waveform.png) · [Makerchip project](https://makerchip.com/v244/ide/~0n5fqclW/p-0Olc2Z) |
 
 ## Folder structure
 
@@ -21,4 +22,4 @@ This section introduces stateful digital design in TL-Verilog. The up/down count
 - [Learning notes](notes/Sequential_Logic_Notes.md)
 - [Simulation results and observations](results/Sequential_Logic_Results.md)
 
-The counter practical has the original program, truth/state table, supplied diagram and waveform, and saved project URL. The captures support a visual check, not an exhaustive automated PASS result. The examples retain the M5 Makerchip header.
+Both sequential practicals have the original program, truth/state table, supplied diagram and waveform, and saved project URL. The captures support a visual check, not an exhaustive automated PASS result. The examples retain the M5 Makerchip header.

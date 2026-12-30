@@ -2,13 +2,14 @@
 
 ## Objective
 
-Learn stateful design, reset, direction control and previous-cycle feedback using the TL-Verilog up/down counter.
+Learn stateful design, reset, direction control and previous-cycle feedback using the TL-Verilog up/down counter and D flip-flop.
 
 ## Practical concepts
 
 | Topic | Core concept | Logic / equation |
 | --- | --- | --- |
 | 08 Up/Down Counter | Sequential logic and feedback | reset → 0; up → previous count + 1; down → previous count - 1 (4-bit modulo 16) |
+| 09 D Flip-Flop | Data storage and reset | Q(t) = 0 if reset(t) = 1; otherwise Q(t) = D(t-1) |
 
 ## TL-Verilog concepts
 
@@ -17,6 +18,8 @@ Learn stateful design, reset, direction control and previous-cycle feedback usin
 - `>>1$count` accesses the preceding cycle's count. The counter diagram's @1 feedback represents this time relationship.
 - A multi-bit waveform may display hexadecimal values: 0xF = 15, 0x14 = 20, 0x19 = 25, 0x28 = 40, 0x32 = 50, and 0x64 = 100.
 - Reset establishes known state; a 4-bit unsigned counter wraps from 15 to 0 when incrementing and from 0 to 15 when decrementing.
+
+- `>>1$d` accesses the preceding cycle's input. When reset is inactive, the D flip-flop output follows this delayed input; active-high reset forces the output to zero.
 
 ## Workflow
 
@@ -28,4 +31,4 @@ Learn stateful design, reset, direction control and previous-cycle feedback usin
 
 ## Learning outcome
 
-Understand how sequential feedback and reset create a stateful counter, including modulo-16 increment and decrement behavior.
+Understand how sequential feedback and reset create a stateful counter, including modulo-16 increment and decrement behavior, and understand one-cycle register storage and reset.
