@@ -2,6 +2,22 @@
 
 [Back to Day 3](../README.md)
 
-Planned practicals: pipelined arithmetic, pipelined error detection, and a two-cycle calculator.
+This section introduces staged computation, pipeline latency and throughput. The first example implements (A+B) × C.
 
-**Status:** Upcoming. Programs, supplied Makerchip URLs, theoretical truth/state tables, original diagram and waveform captures, notes, and simulation observations will be added as each exercise is performed. No simulation evidence is claimed yet.
+## Practicals
+
+| No. | Topic | Source | Truth/state table | Simulation evidence |
+| --- | --- | --- | --- | --- |
+| 12 | Pipelined Arithmetic | [TLV](programs/12_Pipelined_Arithmetic.tlv) | [PNG](screenshots/truth_table/12_Pipelined_Arithmetic_Truth_Table.png) · [TXT](screenshots/truth_table/12_Pipelined_Arithmetic_Truth_Table.txt) | [Diagram](screenshots/diagrams/12_Pipelined_Arithmetic_Diagram.png) · [Waveform](screenshots/waveforms/12_Pipelined_Arithmetic_Waveform.png) · [Makerchip project](https://makerchip.com/v244/ide/~0n5fqclW/p-0WOcy0) |
+
+## Folder structure
+
+- [Programs](programs/)
+- [Makerchip project links](makerchip_urls/README.md)
+- [Truth/state tables](screenshots/truth_table/)
+- [Diagrams](screenshots/diagrams/)
+- [Waveforms](screenshots/waveforms/)
+- [Learning notes](notes/Pipelined_Logic_Notes.md)
+- [Simulation observations](results/Pipelined_Logic_Results.md)
+
+Lab 12 is documented. Pipelined error detection and the two-cycle calculator are upcoming. Source editor and simulation log screenshot folders remain reserved for actual captures.

@@ -1,0 +1,16 @@
+12 Pipelined Arithmetic — Expected Cycle-by-Cycle Table
+@0 generates A, B=5 and C=3. @1 adds A+B. @2 multiplies sum by C.
+Latency: two cycles from @0 to @2.
+
+Cycle | @0 A (dec) | @1 Sum (dec) | @2 Result (decimal / hex)
+------|------------|--------------|--------------------------
+0     | 0          | -            | -
+1     | 1          | 5            | -
+2     | 2          | 6            | 15 / 0xF
+3     | 3          | 7            | 18 / 0x12
+4     | 4          | 8            | 21 / 0x15
+5     | 5          | 9            | 24 / 0x18
+6     | 6          | 10           | 27 / 0x1B
+
+Illustrative uninterrupted input sequence; "-" means pipeline filling.
+This is a theoretical timing table, not measured simulator output.

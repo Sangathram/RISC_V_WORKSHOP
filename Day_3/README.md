@@ -1,6 +1,6 @@
 # Day 3 — Digital Logic with TL-Verilog
 
-Day 3 is organized into combinational, sequential, pipelined and validity-based logic. All eleven documented practicals have a TL-Verilog source, PNG/TXT truth or state table, supplied Makerchip diagram, waveform and project URL.
+Day 3 is organized into combinational, sequential, pipelined and validity-based logic. All twelve documented practicals have a TL-Verilog source, PNG/TXT truth or state table, supplied Makerchip diagram, waveform and project URL.
 
 ## Sections
 
@@ -8,7 +8,7 @@ Day 3 is organized into combinational, sequential, pipelined and validity-based 
 | --- | --- | --- |
 | [Combinational Logic](Combinational_Logic/) | 01–07: Logic gates, vector addition, single-bit MUX, vector MUX, half adder, full adder, calculator | [Overview](Combinational_Logic/README.md) · [Makerchip URLs](Combinational_Logic/makerchip_urls/README.md) · [Notes](Combinational_Logic/notes/Combinational_Logic_Notes.md) · [Results](Combinational_Logic/results/Combinational_Logic_Results.md) |
 | [Sequential Logic](Sequential_Logic/) | 08–11: Up/down counter, D flip-flop, accumulator, sequential calculator | [Overview](Sequential_Logic/README.md) · [Makerchip URLs](Sequential_Logic/makerchip_urls/README.md) · [Notes](Sequential_Logic/notes/Sequential_Logic_Notes.md) · [Results](Sequential_Logic/results/Sequential_Logic_Results.md) |
-| [Pipelined Logic](Pipelined_Logic/) | Upcoming: pipelined arithmetic, error conditions, two-cycle calculator | [Overview](Pipelined_Logic/README.md) |
+| [Pipelined Logic](Pipelined_Logic/) | 12: Pipelined arithmetic; upcoming: error conditions and two-cycle calculator | [Overview](Pipelined_Logic/README.md) · [Makerchip URLs](Pipelined_Logic/makerchip_urls/README.md) · [Notes](Pipelined_Logic/notes/Pipelined_Logic_Notes.md) · [Results](Pipelined_Logic/results/Pipelined_Logic_Results.md) |
 | [Validity](Validity/) | Upcoming: validity-based logic and calculator designs | [Overview](Validity/README.md) |
 
 ## All existing practicals
@@ -26,5 +26,6 @@ Day 3 is organized into combinational, sequential, pipelined and validity-based 
 | 09 | D Flip-Flop | [TLV](Sequential_Logic/programs/09_D_Flip_Flop.tlv) | [PNG](Sequential_Logic/screenshots/truth_table/09_D_Flip_Flop_Truth_Table.png) · [TXT](Sequential_Logic/screenshots/truth_table/09_D_Flip_Flop_Truth_Table.txt) | [Diagram](Sequential_Logic/screenshots/diagrams/09_D_Flip_Flop_Diagram.png) · [Waveform](Sequential_Logic/screenshots/waveforms/09_D_Flip_Flop_Waveform.png) · [Makerchip project](https://makerchip.com/v244/ide/~0n5fqclW/p-0Olc2Z) |
 | 10 | Accumulator | [TLV](Sequential_Logic/programs/10_Accumulator.tlv) | [PNG](Sequential_Logic/screenshots/truth_table/10_Accumulator_Truth_Table.png) · [TXT](Sequential_Logic/screenshots/truth_table/10_Accumulator_Truth_Table.txt) | [Diagram](Sequential_Logic/screenshots/diagrams/10_Accumulator_Diagram.png) · [Waveform](Sequential_Logic/screenshots/waveforms/10_Accumulator_Waveform.png) · [Makerchip project](https://makerchip.com/v244/ide/~0n5fqclW/p-0Pmc5o) |
 | 11 | Sequential Calculator | [TLV](Sequential_Logic/programs/11_Sequential_Calculator.tlv) | [PNG](Sequential_Logic/screenshots/truth_table/11_Sequential_Calculator_Truth_Table.png) · [TXT](Sequential_Logic/screenshots/truth_table/11_Sequential_Calculator_Truth_Table.txt) | [Diagram](Sequential_Logic/screenshots/diagrams/11_Sequential_Calculator_Diagram.png) · [Waveform](Sequential_Logic/screenshots/waveforms/11_Sequential_Calculator_Waveform.png) · [Makerchip project](https://makerchip.com/v244/ide/~0n5fqclW/p-0QJcN9) |
+| 12 | Pipelined Arithmetic | [TLV](Pipelined_Logic/programs/12_Pipelined_Arithmetic.tlv) | [PNG](Pipelined_Logic/screenshots/truth_table/12_Pipelined_Arithmetic_Truth_Table.png) · [TXT](Pipelined_Logic/screenshots/truth_table/12_Pipelined_Arithmetic_Truth_Table.txt) | [Diagram](Pipelined_Logic/screenshots/diagrams/12_Pipelined_Arithmetic_Diagram.png) · [Waveform](Pipelined_Logic/screenshots/waveforms/12_Pipelined_Arithmetic_Waveform.png) · [Makerchip project](https://makerchip.com/v244/ide/~0n5fqclW/p-0WOcy0) |
 
 Each section contains its own programs, project shortcuts, truth tables, diagrams, waveforms, notes and results. Source-code editor and simulation-log screenshots are reserved for future actual captures. The supplied waveforms support visual observations, not an exhaustive automated PASS result.
