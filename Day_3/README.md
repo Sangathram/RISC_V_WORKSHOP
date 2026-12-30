@@ -18,7 +18,7 @@ This folder records the TL-Verilog exercises, Makerchip simulations, and verific
 
 | No. | Topic | Source | Truth table | Simulation evidence |
 | --- | --- | --- | --- | --- |
-| 01 | Logic Gates | [TLV](programs/01_Logic_Gates.tlv) | [PNG](screenshots/truth_table/01_Logic_Gates_Truth_Table.png) · [TXT](screenshots/truth_table/01_Logic_Gates_Truth_Table.txt) | [Diagram](screenshots/diagrams/01_Logic_Gates_Diagram.png) · [Waveform](screenshots/waveforms/01_Logic_Gates_Waveform.png) (captures supplied) |
+| 01 | Logic Gates | [TLV](programs/01_Logic_Gates.tlv) | [PNG](screenshots/truth_table/01_Logic_Gates_Truth_Table.png) · [TXT](screenshots/truth_table/01_Logic_Gates_Truth_Table.txt) | [Diagram](screenshots/diagrams/01_Logic_Gates_Diagram.png) · [Waveform](screenshots/waveforms/01_Logic_Gates_Waveform.png) (captures supplied) · [Makerchip project](https://makerchip.com/v244/ide/~0n5fqclW/p-0Aqcrk) |
 | 02 | Vector Addition | [TLV](programs/02_Vector_Addition.tlv) | [PNG](screenshots/truth_table/02_Vector_Addition_Truth_Table.png) · [TXT](screenshots/truth_table/02_Vector_Addition_Truth_Table.txt) | Pending capture and verification |
 | 03 | Single-Bit MUX | [TLV](programs/03_Single_Bit_MUX.tlv) | [PNG](screenshots/truth_table/03_Single_Bit_MUX_Truth_Table.png) · [TXT](screenshots/truth_table/03_Single_Bit_MUX_Truth_Table.txt) | Pending capture and verification |
 | 04 | Vector MUX | [TLV](programs/04_Vector_MUX.tlv) | [PNG](screenshots/truth_table/04_Vector_MUX_Truth_Table.png) · [TXT](screenshots/truth_table/04_Vector_MUX_Truth_Table.txt) | Pending capture and verification |
@@ -29,7 +29,7 @@ This folder records the TL-Verilog exercises, Makerchip simulations, and verific
 
 ## Makerchip project URLs
 
-The [topic-wise URL list](makerchip_urls/makerchip_url.txt) records the saved simulation project for each exercise. Individual `.url` shortcut templates are present for all eight existing exercises. Their `URL=` fields remain blank until the exact saved project URLs are confirmed.
+The [topic-wise URL list](makerchip_urls/makerchip_url.txt) records the saved simulation project for each exercise. Individual `.url` shortcut templates are present for all eight existing exercises. The Logic Gates project URL has been supplied; other `URL=` fields remain blank until their exact saved project URLs are confirmed.
 
 ## Evidence naming convention
 

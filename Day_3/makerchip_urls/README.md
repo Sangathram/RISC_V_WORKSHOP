@@ -2,11 +2,11 @@
 
 [Master URL list](makerchip_url.txt)
 
-The following Windows Internet Shortcut templates are tracked for the eight existing Day 3 exercises. Each has a blank `URL=` until the exact saved Makerchip project link is supplied; pending templates are not working links. The master list records the same status.
+The following Windows Internet Shortcut templates are tracked for the eight existing Day 3 exercises. Pending shortcuts have a blank `URL=` until the exact saved Makerchip project link is supplied; pending templates are not working links. The master list records the same status.
 
 | Topic | Shortcut template | Status |
 | --- | --- | --- |
-| 01 Logic Gates | [01_Logic_Gates_Makerchip.url](01_Logic_Gates_Makerchip.url) | Pending actual URL |
+| 01 Logic Gates | [01_Logic_Gates_Makerchip.url](01_Logic_Gates_Makerchip.url) | [Project](https://makerchip.com/v244/ide/~0n5fqclW/p-0Aqcrk) — URL supplied |
 | 02 Vector Addition | [02_Vector_Addition_Makerchip.url](02_Vector_Addition_Makerchip.url) | Pending actual URL |
 | 03 Single Bit MUX | [03_Single_Bit_MUX_Makerchip.url](03_Single_Bit_MUX_Makerchip.url) | Pending actual URL |
 | 04 Vector MUX | [04_Vector_MUX_Makerchip.url](04_Vector_MUX_Makerchip.url) | Pending actual URL |
