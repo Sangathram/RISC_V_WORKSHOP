@@ -8,5 +8,5 @@ https://makerchip.com/v244/ide/~0n5fqclW/p-0DNcj8  // 03_Single_Bit_MUX
 https://makerchip.com/v244/ide/~0n5fqclW/p-0EOc6J  // 04_Vector_MUX
 https://makerchip.com/v244/ide/~0n5fqclW/p-0GncL1  // 05_Half_Adder
 https://makerchip.com/v244/ide/~0n5fqclW/p-0JDcQ8  // 06_Full_Adder
-PENDING  // 07_Combinational_Calculator
+https://makerchip.com/v244/ide/~0n5fqclW/p-0L6cYN  // 07_Combinational_Calculator
 PENDING  // 08_Up_Down_Counter

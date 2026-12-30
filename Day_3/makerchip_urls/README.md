@@ -12,7 +12,7 @@ The following Windows Internet Shortcut templates are tracked for the eight exis
 | 04 Vector MUX | [04_Vector_MUX_Makerchip.url](04_Vector_MUX_Makerchip.url) | [Project](https://makerchip.com/v244/ide/~0n5fqclW/p-0EOc6J) — URL supplied |
 | 05 Half Adder | [05_Half_Adder_Makerchip.url](05_Half_Adder_Makerchip.url) | [Project](https://makerchip.com/v244/ide/~0n5fqclW/p-0GncL1) — URL supplied |
 | 06 Full Adder | [06_Full_Adder_Makerchip.url](06_Full_Adder_Makerchip.url) | [Project](https://makerchip.com/v244/ide/~0n5fqclW/p-0JDcQ8) — URL supplied |
-| 07 Combinational Calculator | [07_Combinational_Calculator_Makerchip.url](07_Combinational_Calculator_Makerchip.url) | Pending actual URL |
+| 07 Combinational Calculator | [07_Combinational_Calculator_Makerchip.url](07_Combinational_Calculator_Makerchip.url) | [Project](https://makerchip.com/v244/ide/~0n5fqclW/p-0L6cYN) — URL supplied |
 | 08 Up Down Counter | [08_Up_Down_Counter_Makerchip.url](08_Up_Down_Counter_Makerchip.url) | Pending actual URL |
 
 After saving each simulation, replace that topic's blank `URL=` with its saved Makerchip project URL and update the master list. Never substitute a generic website URL or another exercise's project.
