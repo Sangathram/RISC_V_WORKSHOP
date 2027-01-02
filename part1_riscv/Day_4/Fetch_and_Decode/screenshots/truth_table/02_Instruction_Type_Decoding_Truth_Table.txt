@@ -1,0 +1,17 @@
+PRACTICAL 02 — INSTRUCTION TYPE DECODING
+Expected results (theoretical; simulation pending)
+
+ INDEX  INSTRUCTION  OPCODE HEX  R  I  S  B  U  J
+   0       ADD          33       1  0  0  0  0  0
+   1       ADD          33       1  0  0  0  0  0
+   2       ADDI         13       0  1  0  0  0  0
+   3       ADD          33       1  0  0  0  0  0
+   4       ADD          33       1  0  0  0  0  0
+   5       ADDI         13       0  1  0  0  0  0
+   6       BLT          63       0  0  0  1  0  0
+   7       ADD          33       1  0  0  0  0  0
+
+Opcode = instruction[6:0].
+Only R, I and B types are exercised by the starter program.
+S, U and J type logic is present but not exercised here.
+All type flags are zero when the fetch read is disabled.

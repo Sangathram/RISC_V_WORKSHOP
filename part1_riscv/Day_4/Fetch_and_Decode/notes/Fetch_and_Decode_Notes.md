@@ -7,3 +7,14 @@
 - Instruction memory contains eight 32-bit words; word index is PC[4:2] and read enable is restricted to the program address range.
 - The fetched instruction is read at @1. Later decoding and branch control will use the instruction fields.
 - Expected table is computed from the official starter assembly, not captured from a simulator.
+
+## Practical 01 — Actual observation
+
+The diagram shows PC feedback at @0, reset, and the @1 instruction-memory datapath. The supplied waveform shows sequential byte addresses, word index 0 through 7, and read enable deasserting outside the valid range. The instruction bus represents the transaction displaced into @1.
+
+## Practical 02 — Instruction formats
+
+- `instr[6:0]` is the seven-bit opcode.
+- R (register-register) = 0x33; I (ALU immediate) = 0x13, with other I-format opcodes included; S = 0x23; B = 0x63; U = 0x37 or 0x17; J = 0x6F.
+- The starter program contains R, I and B instructions; the other flags are implemented but cannot be exercised by this program alone.
+- Gate type flags with the valid instruction-memory read enable. The expected table is theoretical until the next capture arrives.

@@ -1,1 +1,2 @@
-# Verified fetch/decode project URLs will be added after simulation.
+01 — Instruction Fetch: https://www.makerchip.com/v244/ide/~0mZfKcyN/p-024cRy
+# 02 — Instruction Type Decoding: pending simulation.

@@ -1,3 +1,4 @@
 # Makerchip URLs
 
-No verified saved project URL for the instruction-fetch practical yet. Record the project's URL after compiling and checking its waveform. The previous starter project is in the Introduction section.
+- [01 — Instruction Fetch](https://www.makerchip.com/v244/ide/~0mZfKcyN/p-024cRy) — participant-supplied actual diagram and waveform.
+- 02 — Instruction Type Decoding: pending simulation.

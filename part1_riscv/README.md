@@ -66,7 +66,7 @@ This repository documents the RISC-V workshop, including ISA, GNU toolchain, Spi
 
 ## Day 4 — Basic RISC-V CPU Design
 
-[View Day 4 Documentation](Day_4/README.md) — introduction, fetch and decode, and RISC-V control logic. Starter evidence is saved and the instruction-fetch practical is prepared.
+[View Day 4 Documentation](Day_4/README.md) — introduction, fetch and decode, and RISC-V control logic. Starter evidence and the visually checked instruction-fetch practical are saved; instruction-type decoding is prepared.
 
 ## Workshop Report — Day 1 to Day 3
 
@@ -81,7 +81,7 @@ The updated **43-page technical report** brings together Day 1 ISA and toolchain
 | 1 | RISC-V ISA and GNU toolchain | Documented |
 | 2 | ABI and RTL verification | Documented; recorded PicoRV32 result: 45, PASS |
 | 3 | Digital logic with TL-Verilog and Makerchip | All 18 practicals documented |
-| 4 | [Basic RISC-V CPU design](Day_4/README.md) | In progress; starter evidence saved |
+| 4 | [Basic RISC-V CPU design](Day_4/README.md) | In progress; instruction fetch documented |
 
 Day 3 captures support visual waveform comparisons with theoretical truth/state tables; they are not independent exhaustive assertion-based tests.
 

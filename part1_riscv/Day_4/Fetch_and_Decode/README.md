@@ -4,8 +4,8 @@
 
 | Practical | Topic | Status |
 | --- | --- | --- |
-| 01 | Program counter and instruction fetch | [Code](programs/01_Instruction_Fetch.tlv) and [expected table](screenshots/truth_table/01_Instruction_Fetch_Truth_Table.txt) prepared; simulation pending |
-| 02 | RISC-V instruction types | Pending |
+| 01 | Program counter and instruction fetch | Visually verified — [Code](programs/01_Instruction_Fetch.tlv) · [Table](screenshots/truth_table/01_Instruction_Fetch_Truth_Table.txt) · [Diagram](screenshots/diagrams/01_Instruction_Fetch_Diagram.png) · [Waveform](screenshots/waveforms/01_Instruction_Fetch_Waveform.png) · [Makerchip](https://www.makerchip.com/v244/ide/~0mZfKcyN/p-024cRy) |
+| 02 | RISC-V instruction types | [Code](programs/02_Instruction_Type_Decoding.tlv) · [Expected table TXT](screenshots/truth_table/02_Instruction_Type_Decoding_Truth_Table.txt) · [PNG](screenshots/truth_table/02_Instruction_Type_Decoding_Truth_Table.png); simulation pending |
 | 03 | Immediate decoding | Pending |
 | 04 | Instruction field decoding | Pending |
 | 05 | Opcode and instruction decoding | Pending |
@@ -20,3 +20,7 @@ The numbering groups the seven fetch/decode lecture topics into incremental impl
 4. Save the project URL, actual diagram and waveform. Do not treat the starter cycle-count PASS as proof that the CPU executes the program.
 
 [Notes](notes/Fetch_and_Decode_Notes.md) · [Results](results/Fetch_and_Decode_Results.md) · [Makerchip links](makerchip_urls/README.md)
+
+## Practical 02 — Next checkpoint
+
+Load [02_Instruction_Type_Decoding.tlv](programs/02_Instruction_Type_Decoding.tlv) as the complete cumulative source. Compile in Makerchip and capture the diagram and the waveform showing opcode and all six type flags. Compare R/I/B flags against the expected table; S/U/J are not exercised by the starter program.
