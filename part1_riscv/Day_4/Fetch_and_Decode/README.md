@@ -6,8 +6,8 @@
 | --- | --- | --- |
 | 01 | Program counter and instruction fetch | Visually verified — [Code](programs/01_Instruction_Fetch.tlv) · [Table](screenshots/truth_table/01_Instruction_Fetch_Truth_Table.txt) · [Diagram](screenshots/diagrams/01_Instruction_Fetch_Diagram.png) · [Waveform](screenshots/waveforms/01_Instruction_Fetch_Waveform.png) · [Makerchip](https://www.makerchip.com/v244/ide/~0mZfKcyN/p-024cRy) |
 | 02 | RISC-V instruction types | Visually verified — [Code](programs/02_Instruction_Type_Decoding.tlv) · [Table](screenshots/truth_table/02_Instruction_Type_Decoding_Truth_Table.txt) · [Diagram](screenshots/diagrams/02_Instruction_Type_Decoding_Diagram.png) · [Waveform](screenshots/waveforms/02_Instruction_Type_Decoding_Waveform.png) · [Makerchip](https://www.makerchip.com/v244/ide/~0mZfKcyN/p-03RcGz) |
-| 03 | Immediate decoding | [Code](programs/03_Immediate_Decoding.tlv) · [Expected table TXT](screenshots/truth_table/03_Immediate_Decoding_Truth_Table.txt) · [PNG](screenshots/truth_table/03_Immediate_Decoding_Truth_Table.png); simulation pending |
-| 04 | Instruction field decoding | Pending |
+| 03 | Immediate decoding | Captured — [Code](programs/03_Immediate_Decoding.tlv) · [Table](screenshots/truth_table/03_Immediate_Decoding_Truth_Table.txt) · [Diagram](screenshots/diagrams/03_Immediate_Decoding_Diagram.png) · [Waveform](screenshots/waveforms/03_Immediate_Decoding_Waveform.png) · [Makerchip](https://www.makerchip.com/v244/ide/~0mZfKcyN/p-03RcGz) (branch label abbreviated) |
+| 04 | Instruction field decoding | [Code](programs/04_Instruction_Field_Decoding.tlv) · [Expected table TXT](screenshots/truth_table/04_Instruction_Field_Decoding_Truth_Table.txt) · [PNG](screenshots/truth_table/04_Instruction_Field_Decoding_Truth_Table.png); simulation pending |
 | 05 | Opcode and instruction decoding | Pending |
 
 The numbering groups the seven fetch/decode lecture topics into incremental implementation checkpoints. Each source file will build on the previous verified version. Exact lecture title endings are truncated in the supplied syllabus screenshot.
@@ -28,3 +28,7 @@ Load [02_Instruction_Type_Decoding.tlv](programs/02_Instruction_Type_Decoding.tl
 ## Practical 03 — Next checkpoint
 
 Use the complete cumulative [03_Immediate_Decoding.tlv](programs/03_Immediate_Decoding.tlv). Inspect `$imm_valid` and `$imm` in Makerchip: ADDI yields 0xA and 0x1; BLT yields 0xFFFFFFF8. R-type instructions have no immediate. Capture actual diagram and waveform before advancing.
+
+## Practical 04 — Next checkpoint
+
+Use the complete cumulative [04_Instruction_Field_Decoding.tlv](programs/04_Instruction_Field_Decoding.tlv). Inspect rs1, rs2, rd, funct3, funct7 and valid flags. Makerchip displays register numbers in hexadecimal (A=10, C=12, D=13, E=14). Compare the waveform to the theoretical table. When possible, clone a Makerchip project for each checkpoint to retain unique live URLs.

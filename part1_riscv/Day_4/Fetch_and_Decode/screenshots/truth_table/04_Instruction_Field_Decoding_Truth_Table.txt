@@ -1,0 +1,20 @@
+PRACTICAL 04 — INSTRUCTION FIELD DECODING
+Expected results (theoretical; simulation pending)
+
+ INDEX  INSTR   RS1  RS2  RD   FUNCT3  FUNCT7
+   0    ADD      0    0   10      0      0
+   1    ADD     10    0   14      0      0
+   2    ADDI    10    -   12      0      -
+   3    ADD     10    0   13      0      0
+   4    ADD     13   14   14      0      0
+   5    ADDI    13    -   13      0      -
+   6    BLT     13   12    -      4      -
+   7    ADD     14    0   10      0      0
+
+Register numbers are decimal; Makerchip may display hex:
+10=A, 12=C, 13=D, 14=E.
+- indicates invalid field; corresponding bus is set to zero.
+RS1=[19:15], RS2=[24:20], RD=[11:7].
+FUNCT3=[14:12], FUNCT7=[31:25] for R-format.
+Validity flags describe the field format, not all semantic
+operand rules for every RV32I opcode.

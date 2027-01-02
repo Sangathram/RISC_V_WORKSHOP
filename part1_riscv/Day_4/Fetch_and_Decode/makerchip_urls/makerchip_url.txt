@@ -1,3 +1,4 @@
 01 — Instruction Fetch: https://www.makerchip.com/v244/ide/~0mZfKcyN/p-024cRy
 02 — Instruction Type Decoding: https://www.makerchip.com/v244/ide/~0mZfKcyN/p-03RcGz
-# 03 — Immediate Decoding: pending simulation.
+03 — Immediate Decoding: https://www.makerchip.com/v244/ide/~0mZfKcyN/p-03RcGz (same mutable project as 02)
+# 04 — Instruction Field Decoding: pending simulation.

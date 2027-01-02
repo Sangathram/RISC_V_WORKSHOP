@@ -26,3 +26,11 @@ The valid fetch window shows R-R-I-R-R-I-B-R and the other types stay low. The d
 ## Practical 03 — Immediate extraction
 
 I-type uses bits [31:20]. S-type joins [31:25] with [11:7]. B-type reorders [31], [7], [30:25] and [11:8], appending a zero bit. U-type shifts the upper 20 bits left by 12; J-type reorders the encoded signed offset and appends a zero bit. I/S/B/J sign-extend to 32 bits. R-type has no immediate. The starter program exercises +10, +1, and -8 only; other forms are implemented but not exercised.
+
+### Practical 03 observation
+
+Actual source and type flags flow into immediate decoding. The waveform visibly shows +10 and +1 and asserts immediate validity during BLT; the branch value label is shortened at the captured zoom. The theoretically decoded offset is -8.
+
+## Practical 04 — Instruction fields
+
+The register fields are rs1 = instruction[19:15], rs2 = instruction[24:20], rd = instruction[11:7]. funct3 is instruction[14:12]; R-format funct7 is instruction[31:25]. Format-specific validity distinguishes register fields from bits that encode immediates. Invalid fields are shown as zero with their respective valid flag low. Semantic control and supported-operation detection are handled in the following lab.

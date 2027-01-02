@@ -4,7 +4,8 @@
 | --- | --- | --- |
 | 01 Instruction Fetch | PC 0, 4, 8, …, 28; word indexes 0–7; eight supplied instruction words | Visual check matches: PC increments by 4 and the @1 read address visits 0–7 with read enable asserted. The expanded instruction-memory entries show all eight expected words. Read enable deasserts after the valid range. |
 | 02 Instruction Type Decoding | Seven-bit opcode; one matching R, I, B flag for each word of the starter program | Visual check matches: in the valid read window, the R-R-I-R-R-I-B-R sequence appears, with S/U/J low. Flags clear after the valid window. |
-| 03 Immediate Decoding | I-type immediates 10 and 1; B-type offset -8 (0xFFFFFFF8) | Pending actual Makerchip simulation |
+| 03 Immediate Decoding | I-type immediates 10 and 1; B-type offset -8 (0xFFFFFFF8) | Visual check shows 0xA and 0x1, plus an immediate-valid pulse at BLT. The branch value is abbreviated by waveform zoom; full hexadecimal value is not visible. |
+| 04 Instruction Field Decoding | Correct source and destination register fields, funct3 and funct7, and field validity | Pending actual Makerchip simulation |
 
 ## 01 — Evidence
 
@@ -23,3 +24,12 @@ The waveform has stage-aligned PC (@0) and fetch (@1) signals. At the reset tran
 - [Expected table](../screenshots/truth_table/02_Instruction_Type_Decoding_Truth_Table.txt)
 
 The @1 opcode and six type flags are driven by the fetched instruction and valid read enable. After reset, the waveform shows R high for ADD, I high for ADDI and B high for BLT. S/U/J stay low because they do not occur in the supplied eight-word program; this does not verify their decoding under an actual corresponding instruction. The opcode bus values are partly compressed at this zoom. No separate source-editor capture or simulation log was supplied.
+
+## 03 — Evidence
+
+- [Diagram](../screenshots/diagrams/03_Immediate_Decoding_Diagram.png)
+- [Waveform](../screenshots/waveforms/03_Immediate_Decoding_Waveform.png)
+- [Makerchip project](https://www.makerchip.com/v244/ide/~0mZfKcyN/p-03RcGz) — same mutable URL as practical 02, so the live project may show the latest code.
+- [Expected table](../screenshots/truth_table/03_Immediate_Decoding_Truth_Table.txt)
+
+The diagram shows immediate extraction fed by the instruction and type flags. During the valid fetch window, the I-format values 0xA and 0x1 are visible. The B-format instruction has an immediate-valid pulse and the expected branch offset from the encoded word is -8 (0xFFFFFFF8). The waveform displays an abbreviated value for that transaction rather than all eight hex digits, so the exact displayed branch value needs a zoomed capture. S/U/J extraction is not exercised by this program. No separate source-editor capture or log was supplied.
