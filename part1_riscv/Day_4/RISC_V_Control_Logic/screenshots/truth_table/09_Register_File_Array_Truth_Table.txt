@@ -1,0 +1,15 @@
+PRACTICAL 09 — REGISTER FILE ARRAY
+Expected values (theoretical; simulation pending)
+
+ REGISTER    RESET VALUE    AFTER SEQUENTIAL PASS
+  x0         00000000           00000000
+  x10        0000000A           00000000
+  x12        0000000C           0000000A
+  x13        0000000D           00000001
+  x14        0000000E           00000000
+
+ All values are hexadecimal (32-bit).
+ x0 must remain zero throughout execution.
+ The /xreg[31:0] hierarchy contains 32 register entries.
+ The observed aliases expose the current register state.
+ Branch redirection is not yet implemented.

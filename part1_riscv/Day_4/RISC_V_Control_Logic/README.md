@@ -1,13 +1,13 @@
 # RISC-V Control Logic
 
-**Status:** In progress; register-file read and ALU captures are saved, and register-file write-back is prepared.
+**Status:** In progress; register-file read, ALU and write-back captures are saved; register-file array inspection is prepared.
 
 | Practical | Topic | Status |
 | --- | --- | --- |
 | 06 | Register file read | Captured — [Code](programs/06_Register_File_Read.tlv) · [Table](screenshots/truth_table/06_Register_File_Read_Truth_Table.txt) · [Diagram](screenshots/diagrams/06_Register_File_Read_Diagram.png) · [Waveform](screenshots/waveforms/06_Register_File_Read_Waveform.png) · [Makerchip](https://www.makerchip.com/v244/ide/~0mZfKcyN/p-06oc1g) (second port below viewport) |
 | 07 | ALU operations | [Code](programs/07_ALU_Operations.tlv) · [Expected table TXT](screenshots/truth_table/07_ALU_Operations_Truth_Table.txt) · [PNG](screenshots/truth_table/07_ALU_Operations_Truth_Table.png) · [Diagram](screenshots/diagrams/07_ALU_Operations_Diagram.png) · [Waveform](screenshots/waveforms/07_ALU_Operations_Waveform.png) · [Makerchip](https://www.makerchip.com/v244/ide/~0mZfKcyN/p-078cQK) — operands and branch captured; result rows below viewport |
-| 08 | Register file write-back | [Code](programs/08_Register_File_Write_Back.tlv) · [Expected table TXT](screenshots/truth_table/08_Register_File_Write_Back_Truth_Table.txt) · [PNG](screenshots/truth_table/08_Register_File_Write_Back_Truth_Table.png); simulation pending |
-| 09 | Array / register file concepts | Pending |
+| 08 | Register file write-back | [Code](programs/08_Register_File_Write_Back.tlv) · [Expected table TXT](screenshots/truth_table/08_Register_File_Write_Back_Truth_Table.txt) · [PNG](screenshots/truth_table/08_Register_File_Write_Back_Truth_Table.png) · [Diagram](screenshots/diagrams/08_Register_File_Write_Back_Diagram.png) · [Waveform](screenshots/waveforms/08_Register_File_Write_Back_Waveform.png) · [Makerchip](https://www.makerchip.com/v244/ide/~0mZfKcyN/p-088czG) — updated operands and taken BLT visible; write-port rows below viewport |
+| 09 | Array / register file concepts | [Code](programs/09_Register_File_Array.tlv) · [Expected table TXT](screenshots/truth_table/09_Register_File_Array_Truth_Table.txt) · [PNG](screenshots/truth_table/09_Register_File_Array_Truth_Table.png); simulation pending |
 | 10 | Branch control and CPU completion | Pending |
 | 11 | Complete CPU simulation | Pending |
 
@@ -30,3 +30,11 @@ The ALU input traces show expected seeded-register and immediate values. The BLT
 ## Practical 08 — Register file write-back
 
 Load [08_Register_File_Write_Back.tlv](programs/08_Register_File_Write_Back.tlv). Enable the write port only for a valid arithmetic result with a valid nonzero destination, while not in reset. BLT does not write a result. The PC still runs sequentially; neither loop execution nor the final sum is expected yet. Inspect rf_wr_en, rf_wr_index, rf_wr_data, result, result_valid and branch_cond. The [expected result table](screenshots/truth_table/08_Register_File_Write_Back_Truth_Table.txt) describes the single sequential program pass.
+
+### Practical 08 observation
+
+The ALU operands now show the updated register values rather than the reset-seeded values. BLT compares 1 with hexadecimal A and branch_cond asserts; the PC still increments sequentially. The result and write-port rows are below the captured viewport. Full register-state verification is deferred to the next checkpoint.
+
+## Practical 09 — Register file array
+
+The existing register-file macro uses /xreg[31:0] to instantiate 32 registers. Each entry contains a 32-bit value and write-select signal. Load [09_Register_File_Array.tlv](programs/09_Register_File_Array.tlv), which adds read-only aliases for five selected register values without changing the datapath. Expand the /xreg array in the waveform, or inspect reg_x0, reg_x10, reg_x12, reg_x13 and reg_x14. Compare with the [expected register-state table](screenshots/truth_table/09_Register_File_Array_Truth_Table.txt). Branch redirection remains disabled.
