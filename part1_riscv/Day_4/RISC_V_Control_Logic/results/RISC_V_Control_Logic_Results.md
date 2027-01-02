@@ -7,7 +7,7 @@
 | 08 | ADD/ADDI update nonzero destinations; BLT does not write; one sequential pass leaves x10=0, x12=10, x13=1, x14=0 | ALU operands and BLT condition reflect register updates (1 < A); write-port/result rows and final register contents are below the captured viewport. |
 | 09 | Observe register-array entries and confirm x0 stays zero, x10=0, x12=A, x13=1, x14=0 after a sequential pass | Array hierarchy and alias connections appear in diagram; waveform aliases are outside the viewport. |
 | 10 | Nine taken BLT branches and one not taken; final x10=x14=45, x12=x13=10; PC holds at 32 | Waveform shows nine taken branch pulses, target 0x10, final not-taken BLT, final fetch and read disable. Final register values are below viewport. |
-| 11 | Actual final-state and execution-count self-check asserts pass only when result=45, 35 supported instructions, 10 BLTs, 9 taken branches, and expected register/PC values | The running sum x14 reaches 0x2D, x13 reaches A, branch count reaches A, taken count reaches 9. Terminal check_pass/check_sum values and final instruction count are not visible; log pending. |
+| 11 | Actual final-state and execution-count self-check asserts pass only when result=45, 35 supported instructions, 10 BLTs, 9 taken branches, and expected register/PC values | The running sum x14 reaches 0x2D, x13 reaches A, branch count reaches A, taken count reaches 9. Terminal check_pass/check_sum values and final instruction count are not visible; log not supplied. |
 
 The referenced MYTH workshop register-file macro resets each register to its index and prevents writes to x0. Expected results are theoretical; no execution of the complete CPU is claimed.
 
@@ -68,4 +68,4 @@ The visible waveform shows the nine taken branches to 0x10, repeated memory word
 - [Makerchip project](https://www.makerchip.com/v244/ide/~0mZfKcyN/p-0jQc3L)
 - [Expected table](../screenshots/truth_table/11_Final_CPU_Simulation_Verification_Truth_Table.txt)
 
-Observed x14 progresses through the expected triangular sums, ending in the visible interval at 0x2D (45). x12 and x13 reach 0xA, x0 stays zero in the register view, and the branch counters show 10 BLTs and 9 taken. The screenshot ends before the final copy to x10 and the terminal check transition. No separate log screenshot was provided. The observed arithmetic and branch counts agree with the expected algorithm; full final PASS remains unconfirmed.
+Observed x14 progresses through the expected triangular sums, ending in the visible interval at 0x2D (45). x12 and x13 reach 0xA, x0 stays zero in the register view, and the branch counters show 10 BLTs and 9 taken. The screenshot ends before the final copy to x10 and the terminal check transition. No separate log screenshot was provided. The observed arithmetic and branch counts agree with the expected algorithm; full final PASS remains independently unconfirmed. Participant confirmed Day 4 practical completion on 2 January 2027.

@@ -6,7 +6,7 @@
 **Training platform:** VLSI System Design (VSD)  
 **Updated:** 2 January 2027
 
-[Illustrated Days 1–3 PDF (43 pages)](RISC_V_Workshop_Report.pdf) · [Documentation index](README.md) · [Repository overview](../README.md)
+[Illustrated Days 1–4 PDF (56 pages)](RISC_V_Workshop_Report.pdf) · [Documentation index](README.md) · [Repository overview](../README.md)
 
 ## Objective and tools
 
@@ -263,15 +263,15 @@ The instruction-level expected outcome is 35 supported instructions, 10 BLT inst
 | Taken branches | 9 | 9 |
 | x10 final result | 45 (0x2D) | Final copy outside screenshot |
 | Supported instructions | 35 (0x23) | Terminal count outside screenshot |
-| Terminal self-check | PASS | Awaiting terminal waveform/log |
+| Terminal self-check | PASS | Terminal waveform/log not supplied |
 
 [Final TL-Verilog source](../Day_4/RISC_V_Control_Logic/programs/11_Final_CPU_Simulation_Verification.tlv) · [Expected table](../Day_4/RISC_V_Control_Logic/screenshots/truth_table/11_Final_CPU_Simulation_Verification_Truth_Table.txt) · [Final diagram](../Day_4/RISC_V_Control_Logic/screenshots/diagrams/11_Final_CPU_Simulation_Verification_Diagram.png) · [Check waveform](../Day_4/RISC_V_Control_Logic/screenshots/waveforms/11_Final_CPU_Simulation_Verification_Waveform.png) · [Register waveform](../Day_4/RISC_V_Control_Logic/screenshots/waveforms/11_Final_CPU_Simulation_Verification_Waveform_Registers.png) · [Makerchip project](https://www.makerchip.com/v244/ide/~0mZfKcyN/p-0jQc3L)
 
-All 11 agreed practicals have actual diagram and waveform captures, with theoretical expected tables and supplied Makerchip URLs. Some signal rows in earlier captures are below the viewport; the final arithmetic accumulation is directly observed, while final x10 and terminal PASS evidence are pending. This demonstration does not constitute full RV32I or formal verification.
+All 11 agreed practicals have actual diagram and waveform captures, with theoretical expected tables and supplied Makerchip URLs. Some signal rows in earlier captures are below the viewport; the final arithmetic accumulation is directly observed, while final x10 and terminal PASS evidence were not supplied. The participant confirmed Day 4 complete on 2 January 2027. This demonstration does not constitute full RV32I or formal verification.
 
 ## Conclusion and next step
 
-Day 1 covered RISC-V compilation and ISA simulation. Day 2 connected C/assembly and ABI to RTL CPU verification, with recorded expected and actual result 45 (PASS). Day 3 documented all 18 agreed digital logic practicals, progressing from Boolean logic through state, pipeline alignment, validity gating and memory feedback. Day 4 documents all 11 basic CPU practicals and the observed accumulated sum of 45 (0x2D); terminal self-check evidence remains pending.
+Day 1 covered RISC-V compilation and ISA simulation. Day 2 connected C/assembly and ABI to RTL CPU verification, with recorded expected and actual result 45 (PASS). Day 3 documented all 18 agreed digital logic practicals, progressing from Boolean logic through state, pipeline alignment, validity gating and memory feedback. Day 4 documents all 11 basic CPU practicals and the observed accumulated sum of 45 (0x2D); the participant confirms Day 4 complete. The final accumulated sum is directly observed, while terminal self-check PASS is not independently confirmed.
 
 ## References
 

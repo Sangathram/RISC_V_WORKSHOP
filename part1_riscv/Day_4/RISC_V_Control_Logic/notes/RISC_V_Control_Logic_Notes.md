@@ -65,4 +65,4 @@ The waveform shows nine branch_cond pulses with repeated target 0x10; the final 
 
 ### Practical 11 observation
 
-The register waveform directly shows x14's cumulative sum reaching 0x2D (45). The counter x13 reaches 0xA and the check counters show 10 BLTs and 9 taken branches. The captures end just before the final x10 copy and check_pass transition; the final self-check and terminal log need one more capture. All eleven planned practicals now have diagram/waveform evidence, with the stated verification limitation.
+The register waveform directly shows x14's cumulative sum reaching 0x2D (45). The counter x13 reaches 0xA and the check counters show 10 BLTs and 9 taken branches. The captures end just before the final x10 copy and check_pass transition; the final self-check transition and terminal log were not supplied. The participant confirmed completion of Day 4. All eleven planned practicals now have diagram/waveform evidence, with the stated verification limitation.

@@ -66,11 +66,11 @@ This repository documents the RISC-V workshop, including ISA, GNU toolchain, Spi
 
 ## Day 4 — Basic RISC-V CPU Design
 
-[View Day 4 Documentation](Day_4/README.md) — introduction, fetch and decode, and RISC-V control logic. All 11 agreed practicals have Makerchip diagram and waveform captures. The final register waveform shows the accumulated sum 0x2D (45), with 10 BLT instructions and 9 taken branches. Terminal self-check and log evidence are pending.
+[View Day 4 Documentation](Day_4/README.md) — introduction, fetch and decode, and RISC-V control logic. All 11 agreed practicals have Makerchip diagram and waveform captures. The final register waveform shows the accumulated sum 0x2D (45), with 10 BLT instructions and 9 taken branches. Day 4 practical work is participant-confirmed complete. Terminal self-check/log evidence was not supplied.
 
 ## Workshop Report — Day 1 to Day 4
 
-The existing **43-page PDF** covers Days 1–3. The editable Markdown report also includes Day 4's 11 CPU design practicals and current verification evidence; the PDF will be extended after terminal verification is captured.
+The updated **56-page illustrated technical report** covers Days 1–4, including all 18 Day 3 and 11 Day 4 practicals. All existing Day 1–3 technical body pages were preserved unchanged; the cover and consolidated conclusion were updated.
 
 - [Combined Workshop Report (PDF)](Documentation/RISC_V_Workshop_Report.pdf)
 - [Editable Technical Report (Markdown)](Documentation/RISC_V_Workshop_Report.md)
@@ -81,7 +81,7 @@ The existing **43-page PDF** covers Days 1–3. The editable Markdown report als
 | 1 | RISC-V ISA and GNU toolchain | Documented |
 | 2 | ABI and RTL verification | Documented; recorded PicoRV32 result: 45, PASS |
 | 3 | Digital logic with TL-Verilog and Makerchip | All 18 practicals documented |
-| 4 | [Basic RISC-V CPU design](Day_4/README.md) | 11 practicals captured; accumulated sum 45 observed; terminal self-check pending |
+| 4 | [Basic RISC-V CPU design](Day_4/README.md) | Complete — 11 practicals documented; accumulated sum 45 observed; terminal self-check not independently confirmed |
 
 Day 3 captures support visual waveform comparisons with theoretical truth/state tables; they are not independent exhaustive assertion-based tests.
 

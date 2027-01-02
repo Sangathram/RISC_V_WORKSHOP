@@ -6,8 +6,8 @@
 
 ## Combined report
 
-- [RISC_V_Workshop_Report.pdf](RISC_V_Workshop_Report.pdf) — 43 pages; original Day 1 and Day 2 technical pages retained, new cover, 19-page Day 3 chapter, and consolidated conclusion.
-- [RISC_V_Workshop_Report.md](RISC_V_Workshop_Report.md) — editable technical summary covering Days 1–4, with per-practical observations and linked evidence. Day 4's terminal verification remains pending; the illustrated PDF still covers Days 1–3.
+- [RISC_V_Workshop_Report.pdf](RISC_V_Workshop_Report.pdf) — 56 pages; all 41 Day 1–3 technical body pages preserved unchanged, updated cover, 13-page Day 4 chapter, and consolidated conclusion.
+- [RISC_V_Workshop_Report.md](RISC_V_Workshop_Report.md) — editable technical summary covering Days 1–4, with per-practical observations and linked evidence. Day 4 completion is participant-confirmed; the terminal PASS/log was not supplied. Both reports now cover Days 1–4.
 
 ## Workshop evidence
 
@@ -16,7 +16,7 @@
 | Day 1 | RISC-V ISA, GNU compilation, Spike and assembly | [Day 1](../Day_1/README.md) |
 | Day 2 | ABI, Icarus Verilog, PicoRV32 and C firmware execution | [Day 2](../Day_2/README.md) |
 | Day 3 | 18 TL-Verilog and Makerchip labs | [Day 3](../Day_3/README.md) |
-| Day 4 | Basic RISC-V CPU, 11 practicals captured; accumulated sum 45 visible; terminal PASS pending | [Day 4](../Day_4/README.md) |
+| Day 4 | Basic RISC-V CPU, complete; 11 practicals documented; accumulated sum 45 visible; terminal PASS/log not supplied | [Day 4](../Day_4/README.md) |
 | Assignment 2 | Separate TL-Verilog submission | [Assignment 2](../Assignment2/README.md) |
 
 ## Day 3 practical sections
