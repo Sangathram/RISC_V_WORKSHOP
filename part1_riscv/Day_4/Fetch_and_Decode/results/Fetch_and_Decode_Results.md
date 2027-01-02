@@ -6,7 +6,7 @@
 | 02 Instruction Type Decoding | Seven-bit opcode; one matching R, I, B flag for each word of the starter program | Visual check matches: in the valid read window, the R-R-I-R-R-I-B-R sequence appears, with S/U/J low. Flags clear after the valid window. |
 | 03 Immediate Decoding | I-type immediates 10 and 1; B-type offset -8 (0xFFFFFFF8) | Visual check shows 0xA and 0x1, plus an immediate-valid pulse at BLT. The branch value is abbreviated by waveform zoom; full hexadecimal value is not visible. |
 | 04 Instruction Field Decoding | Correct source and destination register fields, funct3 and funct7, and field validity | Visually matches the expected register indices, funct3=4 for BLT, funct7=0 for ADD and appropriate format-valid flags. |
-| 05 Individual Instruction Decoding | ADD/ADDI/BLT flags assert for their matching opcodes and function fields | Pending actual Makerchip simulation |
+| 05 Individual Instruction Decoding | ADD/ADDI/BLT flags assert for their matching opcodes and function fields | The supplied waveform shows ADD, ADDI and BLT flags matching the valid R/I/B sequence; the diagram shows their OR as supported_instr. |
 
 ## 01 — Evidence
 
@@ -43,3 +43,12 @@ The diagram shows immediate extraction fed by the instruction and type flags. Du
 - [Expected table](../screenshots/truth_table/04_Instruction_Field_Decoding_Truth_Table.txt)
 
 The diagram connects the fetched instruction and instruction-type flags to register and function fields and their validity flags. The waveform displays rd A/E/C/D/E/D/0/A, rs1 0/A/A/A/D/D/D/E, and rs2 0/0/0/0/E/0/C/0 with the correct format-valid gates. It shows funct3=4 for BLT and zero for ADD/ADDI, and funct7=0 for R-type ADD. The earlier abbreviated branch immediate remains a limitation of the displayed zoom. This visual check does not verify all RV32I encodings; no separate editor capture or log was supplied.
+
+## 05 — Evidence
+
+- [Diagram](../screenshots/diagrams/05_Individual_Instruction_Decoding_Diagram.png)
+- [Waveform](../screenshots/waveforms/05_Individual_Instruction_Decoding_Waveform.png)
+- [Makerchip project](https://www.makerchip.com/v244/ide/~0mZfKcyN/p-05ncxK)
+- [Expected table](../screenshots/truth_table/05_Individual_Instruction_Decoding_Truth_Table.txt)
+
+The actual waveform shows ADD/ADD/ADDI/ADD/ADD/ADDI/BLT/ADD over the valid read window. The three individual flags correspond to the R/I/B format flags; all clear afterward. The supported_instr node appears in the diagram; its waveform row is not visible in the supplied screenshot. The user ran the direct code shared in chat, functionally equivalent to the repository version (comments/formatting differ); exact editor bytes were not supplied. The three-instruction subset is sufficient for the starter program but not a complete RV32I decoder.

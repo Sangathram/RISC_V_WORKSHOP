@@ -1,0 +1,17 @@
+PRACTICAL 06 — REGISTER FILE READ
+Expected results (theoretical; simulation pending)
+
+ INDEX  INSTR  RS1  RS2  EN1 EN2  SRC1 HEX  SRC2 HEX
+   0    ADD     0    0    1   1   00000000  00000000
+   1    ADD    10    0    1   1   0000000A  00000000
+   2    ADDI   10    -    1   0   0000000A  00000000
+   3    ADD    10    0    1   1   0000000A  00000000
+   4    ADD    13   14    1   1   0000000D  0000000E
+   5    ADDI   13    -    1   0   0000000D  00000000
+   6    BLT    13   12    1   1   0000000D  0000000C
+   7    ADD    14    0    1   1   0000000E  00000000
+
+The workshop register-file macro resets xN to N.
+No writes are enabled in this checkpoint.
+Invalid operand outputs are set to zero by the source mux.
+These are initial register contents, not executed results.

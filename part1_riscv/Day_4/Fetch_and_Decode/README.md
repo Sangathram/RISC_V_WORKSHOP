@@ -8,7 +8,7 @@
 | 02 | RISC-V instruction types | Visually verified — [Code](programs/02_Instruction_Type_Decoding.tlv) · [Table](screenshots/truth_table/02_Instruction_Type_Decoding_Truth_Table.txt) · [Diagram](screenshots/diagrams/02_Instruction_Type_Decoding_Diagram.png) · [Waveform](screenshots/waveforms/02_Instruction_Type_Decoding_Waveform.png) · [Makerchip](https://www.makerchip.com/v244/ide/~0mZfKcyN/p-03RcGz) |
 | 03 | Immediate decoding | Captured — [Code](programs/03_Immediate_Decoding.tlv) · [Table](screenshots/truth_table/03_Immediate_Decoding_Truth_Table.txt) · [Diagram](screenshots/diagrams/03_Immediate_Decoding_Diagram.png) · [Waveform](screenshots/waveforms/03_Immediate_Decoding_Waveform.png) · [Makerchip](https://www.makerchip.com/v244/ide/~0mZfKcyN/p-03RcGz) (branch label abbreviated) |
 | 04 | Instruction field decoding | Visually verified — [Code](programs/04_Instruction_Field_Decoding.tlv) · [Table](screenshots/truth_table/04_Instruction_Field_Decoding_Truth_Table.txt) · [Diagram](screenshots/diagrams/04_Instruction_Field_Decoding_Diagram.png) · [Waveform](screenshots/waveforms/04_Instruction_Field_Decoding_Waveform.png) · [Makerchip](https://www.makerchip.com/v244/ide/~0mZfKcyN/p-04mcm5) |
-| 05 | Opcode and instruction decoding | [Code](programs/05_Individual_Instruction_Decoding.tlv) · [Expected table TXT](screenshots/truth_table/05_Individual_Instruction_Decoding_Truth_Table.txt) · [PNG](screenshots/truth_table/05_Individual_Instruction_Decoding_Truth_Table.png); simulation pending |
+| 05 | Opcode and instruction decoding | Visually checked — [Code](programs/05_Individual_Instruction_Decoding.tlv) · [Table](screenshots/truth_table/05_Individual_Instruction_Decoding_Truth_Table.txt) · [Diagram](screenshots/diagrams/05_Individual_Instruction_Decoding_Diagram.png) · [Waveform](screenshots/waveforms/05_Individual_Instruction_Decoding_Waveform.png) · [Makerchip](https://www.makerchip.com/v244/ide/~0mZfKcyN/p-05ncxK) |
 
 The numbering groups the seven fetch/decode lecture topics into incremental implementation checkpoints. Each source file will build on the previous verified version. Exact lecture title endings are truncated in the supplied syllabus screenshot.
 
@@ -36,3 +36,7 @@ Use the complete cumulative [04_Instruction_Field_Decoding.tlv](programs/04_Inst
 ## Practical 05 — Next checkpoint
 
 Use [05_Individual_Instruction_Decoding.tlv](programs/05_Individual_Instruction_Decoding.tlv) as the complete cumulative source. Inspect is_add, is_addi, is_blt and supported_instr. Capture actual diagram and waveform. This is a three-instruction subset required by the starter sum program.
+
+## Section checkpoint
+
+All five fetch/decode practicals now have source, theoretical tables and actual diagrams/waveforms. The full BLT immediate label was abbreviated in the supplied practical 03/04 waveforms, and the supported_instr waveform row was outside the practical 05 capture. Continue with [RISC-V Control Logic](../RISC_V_Control_Logic/README.md).

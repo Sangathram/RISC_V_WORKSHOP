@@ -42,3 +42,7 @@ The supplied waveform shows decoded source/destination registers and function co
 ## Practical 05 — Individual instructions
 
 The starter program requires three operations: ADD (opcode 0x33, funct3 0, funct7 0), ADDI (opcode 0x13, funct3 0), and BLT (opcode 0x63, funct3 4). The individual decode flags combine the format classification and instruction fields; supported_instr is their OR. The flags are gated by instruction validity through the format flags. This deliberately implements a small subset suitable for the supplied program, not a full RV32I decoder.
+
+### Practical 05 observation
+
+The actual waveform shows the ADD, ADDI and BLT decode flags aligned with the instruction types. The actual diagram connects the three individual decode signals to supported_instr. With all five fetch/decode checkpoints documented, the next work is register-file reads and arithmetic/control.
