@@ -5,7 +5,8 @@
 | 06 | Two format-qualified read ports return seeded register contents xN=N; unused operands zero; no writes | Diagram shows both port controls and xreg[31:0]. The visible first read data row shows expected 0/A/D/E. Other read and source rows are below the captured viewport; complete port verification needs an additional waveform view. |
 | 07 | ADD/ADDI produce arithmetic results using seeded registers; BLT signed comparison false for 13<12 | ALU operand traces and branch condition agree with expectations; result/result_valid rows are outside the captured viewport. |
 | 08 | ADD/ADDI update nonzero destinations; BLT does not write; one sequential pass leaves x10=0, x12=10, x13=1, x14=0 | ALU operands and BLT condition reflect register updates (1 < A); write-port/result rows and final register contents are below the captured viewport. |
-| 09 | Observe register-array entries and confirm x0 stays zero, x10=0, x12=A, x13=1, x14=0 after a sequential pass | Pending actual Makerchip simulation |
+| 09 | Observe register-array entries and confirm x0 stays zero, x10=0, x12=A, x13=1, x14=0 after a sequential pass | Array hierarchy and alias connections appear in diagram; waveform aliases are outside the viewport. |
+| 10 | Nine taken BLT branches and one not taken; final x10=x14=45, x12=x13=10; PC holds at 32 | Reference instruction-level model agrees; Makerchip simulation pending |
 
 The referenced MYTH workshop register-file macro resets each register to its index and prevents writes to x0. Expected results are theoretical; no execution of the complete CPU is claimed.
 
@@ -35,3 +36,16 @@ The ALU first operand shows 0/A/D/E; the second operand shows 0/A/E/1/C, consist
 - [Expected table](../screenshots/truth_table/08_Register_File_Write_Back_Truth_Table.txt)
 
 The participant's new screenshots show a generated diagram and waveform after the earlier TL-Verilog parsing error. At BLT the operand values are 1 and A in hexadecimal and branch_cond is high. This is consistent with arithmetic write-back. The PC still advances without redirecting. The write-port signals and arithmetic result rows are not visible; the exact write trace and final array state are not independently verified from this capture.
+
+## 09 — Evidence
+
+- [Diagram](../screenshots/diagrams/09_Register_File_Array_Diagram.png)
+- [Waveform](../screenshots/waveforms/09_Register_File_Array_Waveform.png)
+- [Makerchip project](https://www.makerchip.com/v244/ide/~0mZfKcyN/p-00qcML)
+- [Expected table](../screenshots/truth_table/09_Register_File_Array_Truth_Table.txt)
+
+The diagram shows /xreg[31:0] connected to the read-only aliases. The visible waveform repeats the arithmetic operands and single BLT condition from practical 08. The five alias value rows are below the captured viewport. The register values remain theoretical until directly observed.
+
+## 10 — Expected reference outcome
+
+An instruction-level reference model gives 35 executed instructions, 9 taken branches followed by one not taken, final x10=x14=45 (0x2D), x12=x13=10 (0xA), x0=0 and PC=32. This is not a TL-Verilog simulation result. Actual diagram and waveform are pending.

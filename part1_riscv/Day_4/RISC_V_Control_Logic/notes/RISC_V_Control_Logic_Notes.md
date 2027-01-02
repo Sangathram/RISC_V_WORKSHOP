@@ -39,3 +39,15 @@ The branch comparator now sees 1 and A (hexadecimal), and branch_cond asserts. T
 - The read-only aliases expose five selected entries in the CPU waveform without modifying the register file.
 - In this workshop macro, reset seeds xN=N; architectural x0 stays zero. After the sequential pass, expected x10=0, x12=A, x13=1, x14=0 (hexadecimal).
 - The final sum 45 requires the branch feedback implemented in a later practical.
+
+### Practical 09 observation
+
+The register hierarchy and five aliases are visible in the diagram. The alias signals are below the waveform viewport, so their exact values are not yet confirmed.
+
+## Practical 10 — Branch control and CPU completion
+
+- The CPU PC is moved from @0 to @1, the same stage as fetch, decode and execute. The next clock uses the previous transaction's PC and branch outcome; this preserves sequential instruction execution when a branch is taken.
+- For BLT, branch_target = pc + imm. At PC 24 the signed byte displacement -8 selects PC 16.
+- The startup code initializes the sum and counter; the loop adds 0 through 9 (equivalent to summing 1 through 9), then exits when the counter reaches 10.
+- Nine branches should be taken and the tenth should fall through. After writing the sum to x10 the PC holds at 32 and fetch is disabled.
+- Expected final x10=x14=45 (0x2D), x12=x13=10 (0xA), x0=0. The 35-instruction reference model confirms the expected algorithm, not the compiled RTL implementation.

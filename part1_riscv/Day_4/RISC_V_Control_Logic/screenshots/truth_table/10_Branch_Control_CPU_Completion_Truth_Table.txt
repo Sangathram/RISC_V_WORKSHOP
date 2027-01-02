@@ -1,0 +1,21 @@
+PRACTICAL 10 — BRANCH CONTROL AND CPU COMPLETION
+Expected results (theoretical; simulation pending)
+
+ LOOP i     x14 SUM       x13 AFTER INC      BLT TAKEN
+   0            0                1                1
+   1            1                2                1
+   2            3                3                1
+   3            6                4                1
+   4           10                5                1
+   5           15                6                1
+   6           21                7                1
+   7           28                8                1
+   8           36                9                1
+   9           45               10                0
+
+ Values in rows are decimal.
+ BLT at PC=24 targets PC=16 (offset -8 bytes).
+ Nine taken branches, then one not taken.
+ Final x10=x14=45 (0x2D); x12=x13=10 (0xA).
+ PC=32 (0x20) holds; instruction read disabled.
+ This is an ADD/ADDI/BLT subset, not all RV32I.
