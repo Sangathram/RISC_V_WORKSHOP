@@ -1,0 +1,3 @@
+# Starter evidence and observations
+
+The participant supplied the architecture slide, official starter reference slide, a Makerchip diagram, waveform and project URL. The diagram shows @0 stimuli and @1 instruction-memory address, enable and data, with /imem[7:0]. The waveform shows changing address and enable values. Since the source editor and log were not supplied, the exact stimulus cannot be independently verified. No completed CPU or deterministic instruction-fetch result is established. The reference TLV contains the official starter with the instruction-memory macro enabled, matching the visible interface in broad terms.

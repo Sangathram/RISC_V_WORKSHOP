@@ -1,0 +1,16 @@
+PRACTICAL 01 — INSTRUCTION FETCH
+Expected result table (theoretical; not a simulation capture)
+
+ PC (HEX)   WORD INDEX   INSTRUCTION   MACHINE CODE (HEX)
+ 00000000        0       ADD           00000533
+ 00000004        1       ADD           00050733
+ 00000008        2       ADDI          00A50613
+ 0000000C        3       ADD           000506B3
+ 00000010        4       ADD           00E68733
+ 00000014        5       ADDI          00168693
+ 00000018        6       BLT           FEC6CCE3
+ 0000001C        7       ADD           00070533
+
+The instruction address is PC[4:2].
+Read enable is high for active program addresses 0–28.
+No branch is executed yet. Subsequent reads are disabled.

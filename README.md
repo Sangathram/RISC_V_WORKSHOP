@@ -15,7 +15,7 @@ The existing workshop work is organized in [`part1_riscv/`](part1_riscv/README.m
 | [Day 1 — ISA and GNU Toolchain](part1_riscv/Day_1/README.md) | Documented |
 | [Day 2 — ABI and RTL Verification](part1_riscv/Day_2/README.md) | Documented |
 | [Day 3 — Digital Logic and TL-Verilog](part1_riscv/Day_3/README.md) | 18 practicals documented |
-| [Day 4 — Basic RISC-V CPU Design](part1_riscv/Day_4/README.md) | Upcoming |
+| [Day 4 — Basic RISC-V CPU Design](part1_riscv/Day_4/README.md) | In progress |
 | [Assignment 2](part1_riscv/Assignment2/README.md) | Existing submission |
 
 ## Technical report

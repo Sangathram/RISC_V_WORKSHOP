@@ -16,6 +16,7 @@
 | Day 1 | RISC-V ISA, GNU compilation, Spike and assembly | [Day 1](../Day_1/README.md) |
 | Day 2 | ABI, Icarus Verilog, PicoRV32 and C firmware execution | [Day 2](../Day_2/README.md) |
 | Day 3 | 18 TL-Verilog and Makerchip labs | [Day 3](../Day_3/README.md) |
+| Day 4 | Basic RISC-V CPU, in progress | [Day 4](../Day_4/README.md) |
 | Assignment 2 | Separate TL-Verilog submission | [Assignment 2](../Assignment2/README.md) |
 
 ## Day 3 practical sections
