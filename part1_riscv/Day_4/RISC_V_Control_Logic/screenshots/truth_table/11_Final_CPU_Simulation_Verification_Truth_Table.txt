@@ -1,0 +1,21 @@
+PRACTICAL 11 — FINAL CPU SIMULATION AND VERIFICATION
+Expected self-check (theoretical; simulation pending)
+
+ SIGNAL / REGISTER      EXPECTED HEX       DECIMAL
+ check_done                  1                 1
+ check_sum                   2D               45
+ check_instructions          23               35
+ check_taken                 9                 9
+ check_branches              A                10
+ reg_x0                      0                 0
+ reg_x10                     2D               45
+ reg_x12                     A                10
+ reg_x13                     A                10
+ reg_x14                     2D               45
+ pc                          20               32
+ check_pass                  1                 1
+ check_fail                  0                 0
+
+ All checks must pass at the stopped PC.
+ The timeout fails rather than falsely passing.
+ Scope: ADD, ADDI and BLT sample-program verification.

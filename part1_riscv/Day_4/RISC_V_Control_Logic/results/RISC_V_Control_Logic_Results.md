@@ -6,7 +6,8 @@
 | 07 | ADD/ADDI produce arithmetic results using seeded registers; BLT signed comparison false for 13<12 | ALU operand traces and branch condition agree with expectations; result/result_valid rows are outside the captured viewport. |
 | 08 | ADD/ADDI update nonzero destinations; BLT does not write; one sequential pass leaves x10=0, x12=10, x13=1, x14=0 | ALU operands and BLT condition reflect register updates (1 < A); write-port/result rows and final register contents are below the captured viewport. |
 | 09 | Observe register-array entries and confirm x0 stays zero, x10=0, x12=A, x13=1, x14=0 after a sequential pass | Array hierarchy and alias connections appear in diagram; waveform aliases are outside the viewport. |
-| 10 | Nine taken BLT branches and one not taken; final x10=x14=45, x12=x13=10; PC holds at 32 | Reference instruction-level model agrees; Makerchip simulation pending |
+| 10 | Nine taken BLT branches and one not taken; final x10=x14=45, x12=x13=10; PC holds at 32 | Waveform shows nine taken branch pulses, target 0x10, final not-taken BLT, final fetch and read disable. Final register values are below viewport. |
+| 11 | Actual final-state and execution-count self-check asserts pass only when result=45, 35 supported instructions, 10 BLTs, 9 taken branches, and expected register/PC values | Pending actual Makerchip simulation |
 
 The referenced MYTH workshop register-file macro resets each register to its index and prevents writes to x0. Expected results are theoretical; no execution of the complete CPU is claimed.
 
@@ -49,3 +50,12 @@ The diagram shows /xreg[31:0] connected to the read-only aliases. The visible wa
 ## 10 — Expected reference outcome
 
 An instruction-level reference model gives 35 executed instructions, 9 taken branches followed by one not taken, final x10=x14=45 (0x2D), x12=x13=10 (0xA), x0=0 and PC=32. This is not a TL-Verilog simulation result. Actual diagram and waveform are pending.
+
+## 10 — Evidence
+
+- [Diagram](../screenshots/diagrams/10_Branch_Control_CPU_Completion_Diagram.png)
+- [Waveform](../screenshots/waveforms/10_Branch_Control_CPU_Completion_Waveform.png)
+- [Makerchip project](https://www.makerchip.com/v244/ide/~0mZfKcyN/p-0gYcm2)
+- [Expected table](../screenshots/truth_table/10_Branch_Control_CPU_Completion_Truth_Table.txt)
+
+The visible waveform shows the nine taken branches to 0x10, repeated memory word addresses 4–6, increasing counter operands and the final equal comparison A versus A. Fetch proceeds to word 7 and then disables. The last sum write result and final register aliases are outside the viewport. The final arithmetic value and exact instruction count are therefore to be confirmed by practical 11's actual self-check.

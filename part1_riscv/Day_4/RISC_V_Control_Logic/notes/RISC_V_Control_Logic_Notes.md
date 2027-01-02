@@ -51,3 +51,14 @@ The register hierarchy and five aliases are visible in the diagram. The alias si
 - The startup code initializes the sum and counter; the loop adds 0 through 9 (equivalent to summing 1 through 9), then exits when the counter reaches 10.
 - Nine branches should be taken and the tenth should fall through. After writing the sum to x10 the PC holds at 32 and fetch is disabled.
 - Expected final x10=x14=45 (0x2D), x12=x13=10 (0xA), x0=0. The 35-instruction reference model confirms the expected algorithm, not the compiled RTL implementation.
+
+### Practical 10 observation
+
+The waveform shows nine branch_cond pulses with repeated target 0x10; the final BLT tests A against A and falls through. Instruction memory reads later disable. This supports successful branch control; the final sum register rows are below the captured window.
+
+## Practical 11 — Final CPU simulation and verification
+
+- Counters record the number of valid supported instructions, BLT instructions and taken branches since reset.
+- The final state is evaluated after PC reaches 0x20 and the last write has completed.
+- The sum, five register values and the three counters are compared with expected values. Success is conditional on all checks; an incorrect terminal state or a timeout triggers failure instead.
+- The self-check proves only this sample program on the implemented three-instruction subset. Actual waveform and simulation log are required to claim it passed.

@@ -1,6 +1,6 @@
 # RISC-V Control Logic
 
-**Status:** In progress; register-file read, ALU, write-back and register-file array captures are saved; branch control is prepared.
+**Status:** In progress; register-file read, ALU, write-back, register-file array and branch control captures are saved; final self-check is prepared.
 
 | Practical | Topic | Status |
 | --- | --- | --- |
@@ -8,8 +8,8 @@
 | 07 | ALU operations | [Code](programs/07_ALU_Operations.tlv) · [Expected table TXT](screenshots/truth_table/07_ALU_Operations_Truth_Table.txt) · [PNG](screenshots/truth_table/07_ALU_Operations_Truth_Table.png) · [Diagram](screenshots/diagrams/07_ALU_Operations_Diagram.png) · [Waveform](screenshots/waveforms/07_ALU_Operations_Waveform.png) · [Makerchip](https://www.makerchip.com/v244/ide/~0mZfKcyN/p-078cQK) — operands and branch captured; result rows below viewport |
 | 08 | Register file write-back | [Code](programs/08_Register_File_Write_Back.tlv) · [Expected table TXT](screenshots/truth_table/08_Register_File_Write_Back_Truth_Table.txt) · [PNG](screenshots/truth_table/08_Register_File_Write_Back_Truth_Table.png) · [Diagram](screenshots/diagrams/08_Register_File_Write_Back_Diagram.png) · [Waveform](screenshots/waveforms/08_Register_File_Write_Back_Waveform.png) · [Makerchip](https://www.makerchip.com/v244/ide/~0mZfKcyN/p-088czG) — updated operands and taken BLT visible; write-port rows below viewport |
 | 09 | Array / register file concepts | [Code](programs/09_Register_File_Array.tlv) · [Expected table TXT](screenshots/truth_table/09_Register_File_Array_Truth_Table.txt) · [PNG](screenshots/truth_table/09_Register_File_Array_Truth_Table.png) · [Diagram](screenshots/diagrams/09_Register_File_Array_Diagram.png) · [Waveform](screenshots/waveforms/09_Register_File_Array_Waveform.png) · [Makerchip](https://www.makerchip.com/v244/ide/~0mZfKcyN/p-00qcML) — array and aliases in diagram; alias rows below viewport |
-| 10 | Branch control and CPU completion | [Code](programs/10_Branch_Control_CPU_Completion.tlv) · [Expected table TXT](screenshots/truth_table/10_Branch_Control_CPU_Completion_Truth_Table.txt) · [PNG](screenshots/truth_table/10_Branch_Control_CPU_Completion_Truth_Table.png); simulation pending |
-| 11 | Complete CPU simulation | Pending |
+| 10 | Branch control and CPU completion | [Code](programs/10_Branch_Control_CPU_Completion.tlv) · [Expected table TXT](screenshots/truth_table/10_Branch_Control_CPU_Completion_Truth_Table.txt) · [PNG](screenshots/truth_table/10_Branch_Control_CPU_Completion_Truth_Table.png) · [Diagram](screenshots/diagrams/10_Branch_Control_CPU_Completion_Diagram.png) · [Waveform](screenshots/waveforms/10_Branch_Control_CPU_Completion_Waveform.png) · [Makerchip](https://www.makerchip.com/v244/ide/~0mZfKcyN/p-0gYcm2) — loop execution visible; final register rows below viewport |
+| 11 | Complete CPU simulation | [Code](programs/11_Final_CPU_Simulation_Verification.tlv) · [Expected table TXT](screenshots/truth_table/11_Final_CPU_Simulation_Verification_Truth_Table.txt) · [PNG](screenshots/truth_table/11_Final_CPU_Simulation_Verification_Truth_Table.png); simulation pending |
 
 The eight lessons in the course include theory and implementation activities; the practical numbering is a working grouping based on the syllabus. Final verification will check the actual sum 45 (0x2D), not just elapsed simulation cycles.
 
@@ -46,3 +46,11 @@ The generated diagram includes the register-array hierarchy and five alias conne
 ## Practical 10 — Branch control and CPU completion
 
 Load [10_Branch_Control_CPU_Completion.tlv](programs/10_Branch_Control_CPU_Completion.tlv). The PC is evaluated in @1 alongside the execute stage; the next cycle uses the previous cycle's branch condition and target. This avoids executing the fall-through instruction on a taken branch without requiring an additional flush mechanism. The branch target adds the signed immediate to the byte PC. A taken BLT from 0x18 redirects to 0x10, and execution stops fetching at 0x20. The expected final x10 and x14 are 45 (0x2D); this remains a three-instruction subset, not full RV32I. The existing elapsed-cycle simulation flag does not verify the result; the next practical will add a self-check.
+
+### Practical 10 observation
+
+The waveform shows nine branch_cond pulses, repeated instruction memory indices 4, 5, 6, and branch_target=0x10 on loop branches. The last BLT has equal operands A and A, does not redirect, and execution fetches instruction 7 before disabling instruction reads. This confirms the loop-control pattern. The final x10/x14 rows are not visible, so the numeric sum still requires the final self-check.
+
+## Practical 11 — Final CPU simulation and verification
+
+Load [11_Final_CPU_Simulation_Verification.tlv](programs/11_Final_CPU_Simulation_Verification.tlv). A simulation-only self-check replaces the elapsed-cycle success flag. It counts valid supported instructions, BLT instructions and taken branches; checks the final register state and program termination; asserts passed only if all expected values match; and asserts failed on incorrect final state or timeout. Inspect check_sum=0x2D, check_instructions=0x23, check_branches=0xA, check_taken=9, check_done=1, check_pass=1 and check_fail=0. These remain expected until successful Makerchip simulation. This is a verification of the supplied ADD/ADDI/BLT program, not full ISA or formal verification.
