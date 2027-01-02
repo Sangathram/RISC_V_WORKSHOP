@@ -3,7 +3,8 @@
 | Practical | Expected result | Observed result |
 | --- | --- | --- |
 | 01 Instruction Fetch | PC 0, 4, 8, …, 28; word indexes 0–7; eight supplied instruction words | Visual check matches: PC increments by 4 and the @1 read address visits 0–7 with read enable asserted. The expanded instruction-memory entries show all eight expected words. Read enable deasserts after the valid range. |
-| 02 Instruction Type Decoding | Seven-bit opcode; one matching R, I, B flag for each word of the starter program | Pending actual Makerchip simulation |
+| 02 Instruction Type Decoding | Seven-bit opcode; one matching R, I, B flag for each word of the starter program | Visual check matches: in the valid read window, the R-R-I-R-R-I-B-R sequence appears, with S/U/J low. Flags clear after the valid window. |
+| 03 Immediate Decoding | I-type immediates 10 and 1; B-type offset -8 (0xFFFFFFF8) | Pending actual Makerchip simulation |
 
 ## 01 — Evidence
 
@@ -13,3 +14,12 @@
 - [Expected table](../screenshots/truth_table/01_Instruction_Fetch_Truth_Table.txt)
 
 The waveform has stage-aligned PC (@0) and fetch (@1) signals. At the reset transition, the traces are displaced by a cycle; compare a transaction's own stages. Instruction bus labels are abbreviated in the overview, but the expanded /imem entries show the full encoded words. The checks are visual; no exhaustive assertion or complete CPU execution is claimed. A source-editor export or separate simulation log was not supplied.
+
+## 02 — Evidence
+
+- [Diagram](../screenshots/diagrams/02_Instruction_Type_Decoding_Diagram.png)
+- [Waveform](../screenshots/waveforms/02_Instruction_Type_Decoding_Waveform.png)
+- [Makerchip project](https://www.makerchip.com/v244/ide/~0mZfKcyN/p-03RcGz)
+- [Expected table](../screenshots/truth_table/02_Instruction_Type_Decoding_Truth_Table.txt)
+
+The @1 opcode and six type flags are driven by the fetched instruction and valid read enable. After reset, the waveform shows R high for ADD, I high for ADDI and B high for BLT. S/U/J stay low because they do not occur in the supplied eight-word program; this does not verify their decoding under an actual corresponding instruction. The opcode bus values are partly compressed at this zoom. No separate source-editor capture or simulation log was supplied.

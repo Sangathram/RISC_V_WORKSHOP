@@ -1,0 +1,17 @@
+PRACTICAL 03 — IMMEDIATE DECODING
+Expected results (theoretical; simulation pending)
+
+ INDEX  INSTRUCTION       FORMAT  IMM VALID  IMM (HEX)  SIGNED
+   0    ADD x10,x0,x0        R        0      00000000     N/A
+   1    ADD x14,x10,x0       R        0      00000000     N/A
+   2    ADDI x12,x10,10      I        1      0000000A      10
+   3    ADD x13,x10,x0       R        0      00000000     N/A
+   4    ADD x14,x13,x14      R        0      00000000     N/A
+   5    ADDI x13,x13,1       I        1      00000001       1
+   6    BLT x13,x12,-8       B        1      FFFFFFF8      -8
+   7    ADD x10,x14,x0       R        0      00000000     N/A
+
+I/S/B/J immediates are sign-extended to 32 bits.
+U-type forms a 32-bit value from bits [31:12] and 12 zeros.
+Branch offsets include the implicit low-order zero bit.
+Only I and B immediates are exercised by this starter program.

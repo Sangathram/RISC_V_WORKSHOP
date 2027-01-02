@@ -18,3 +18,11 @@ The diagram shows PC feedback at @0, reset, and the @1 instruction-memory datapa
 - R (register-register) = 0x33; I (ALU immediate) = 0x13, with other I-format opcodes included; S = 0x23; B = 0x63; U = 0x37 or 0x17; J = 0x6F.
 - The starter program contains R, I and B instructions; the other flags are implemented but cannot be exercised by this program alone.
 - Gate type flags with the valid instruction-memory read enable. The expected table is theoretical until the next capture arrives.
+
+### Practical 02 observation
+
+The valid fetch window shows R-R-I-R-R-I-B-R and the other types stay low. The diagram includes all six format flags driven by opcode and read enable.
+
+## Practical 03 — Immediate extraction
+
+I-type uses bits [31:20]. S-type joins [31:25] with [11:7]. B-type reorders [31], [7], [30:25] and [11:8], appending a zero bit. U-type shifts the upper 20 bits left by 12; J-type reorders the encoded signed offset and appends a zero bit. I/S/B/J sign-extend to 32 bits. R-type has no immediate. The starter program exercises +10, +1, and -8 only; other forms are implemented but not exercised.

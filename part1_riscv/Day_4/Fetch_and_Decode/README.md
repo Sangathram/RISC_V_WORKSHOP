@@ -5,8 +5,8 @@
 | Practical | Topic | Status |
 | --- | --- | --- |
 | 01 | Program counter and instruction fetch | Visually verified — [Code](programs/01_Instruction_Fetch.tlv) · [Table](screenshots/truth_table/01_Instruction_Fetch_Truth_Table.txt) · [Diagram](screenshots/diagrams/01_Instruction_Fetch_Diagram.png) · [Waveform](screenshots/waveforms/01_Instruction_Fetch_Waveform.png) · [Makerchip](https://www.makerchip.com/v244/ide/~0mZfKcyN/p-024cRy) |
-| 02 | RISC-V instruction types | [Code](programs/02_Instruction_Type_Decoding.tlv) · [Expected table TXT](screenshots/truth_table/02_Instruction_Type_Decoding_Truth_Table.txt) · [PNG](screenshots/truth_table/02_Instruction_Type_Decoding_Truth_Table.png); simulation pending |
-| 03 | Immediate decoding | Pending |
+| 02 | RISC-V instruction types | Visually verified — [Code](programs/02_Instruction_Type_Decoding.tlv) · [Table](screenshots/truth_table/02_Instruction_Type_Decoding_Truth_Table.txt) · [Diagram](screenshots/diagrams/02_Instruction_Type_Decoding_Diagram.png) · [Waveform](screenshots/waveforms/02_Instruction_Type_Decoding_Waveform.png) · [Makerchip](https://www.makerchip.com/v244/ide/~0mZfKcyN/p-03RcGz) |
+| 03 | Immediate decoding | [Code](programs/03_Immediate_Decoding.tlv) · [Expected table TXT](screenshots/truth_table/03_Immediate_Decoding_Truth_Table.txt) · [PNG](screenshots/truth_table/03_Immediate_Decoding_Truth_Table.png); simulation pending |
 | 04 | Instruction field decoding | Pending |
 | 05 | Opcode and instruction decoding | Pending |
 
@@ -24,3 +24,7 @@ The numbering groups the seven fetch/decode lecture topics into incremental impl
 ## Practical 02 — Next checkpoint
 
 Load [02_Instruction_Type_Decoding.tlv](programs/02_Instruction_Type_Decoding.tlv) as the complete cumulative source. Compile in Makerchip and capture the diagram and the waveform showing opcode and all six type flags. Compare R/I/B flags against the expected table; S/U/J are not exercised by the starter program.
+
+## Practical 03 — Next checkpoint
+
+Use the complete cumulative [03_Immediate_Decoding.tlv](programs/03_Immediate_Decoding.tlv). Inspect `$imm_valid` and `$imm` in Makerchip: ADDI yields 0xA and 0x1; BLT yields 0xFFFFFFF8. R-type instructions have no immediate. Capture actual diagram and waveform before advancing.
