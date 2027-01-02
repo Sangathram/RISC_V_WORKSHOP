@@ -1602,3 +1602,401 @@ trailer
 startxref
 4707524
 %%EOF
+
+143 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/README.md)>>/Rect[43 229.88977 163.03 241.88977]/BS<</W 0>>/Subtype/Link/NM(fitz-L0)>>
+endobj
+
+144 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Combinational_Logic/programs/01_Logic_Gates.tlv)>>/Rect[43 675.3898 119.518 686.3898]/BS<</W 0>>/Subtype/Link/NM(fitz-L0)>>
+endobj
+
+145 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Combinational_Logic/screenshots/truth_table/01_Logic_Gates_Truth_Table.txt)>>/Rect[136.518 675.3898 206.529 686.3898]/BS<</W 0>>/Subtype/Link/NM(fitz-L1)>>
+endobj
+
+147 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Combinational_Logic/screenshots/diagrams/01_Logic_Gates_Diagram.png)>>/Rect[43 656.3898 552.2756 668.3898]/BS<</W 0>>/Subtype/Link/NM(fitz-L2)>>
+endobj
+
+148 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Combinational_Logic/screenshots/waveforms/01_Logic_Gates_Waveform.png)>>/Rect[43 315.4494 552.2756 327.4494]/BS<</W 0>>/Subtype/Link/NM(fitz-L3)>>
+endobj
+
+149 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Combinational_Logic/programs/02_Vector_Addition.tlv)>>/Rect[43 675.3898 119.518 686.3898]/BS<</W 0>>/Subtype/Link/NM(fitz-L0)>>
+endobj
+
+150 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Combinational_Logic/screenshots/truth_table/02_Vector_Addition_Truth_Table.txt)>>/Rect[136.518 675.3898 206.529 686.3898]/BS<</W 0>>/Subtype/Link/NM(fitz-L1)>>
+endobj
+
+152 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Combinational_Logic/screenshots/diagrams/02_Vector_Addition_Diagram.png)>>/Rect[43 656.3898 552.2756 668.3898]/BS<</W 0>>/Subtype/Link/NM(fitz-L2)>>
+endobj
+
+153 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Combinational_Logic/screenshots/waveforms/02_Vector_Addition_Waveform.png)>>/Rect[43 247.11042 552.2756 259.1104]/BS<</W 0>>/Subtype/Link/NM(fitz-L3)>>
+endobj
+
+154 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Combinational_Logic/programs/03_Single_Bit_MUX.tlv)>>/Rect[43 688.8898 119.518 699.8898]/BS<</W 0>>/Subtype/Link/NM(fitz-L0)>>
+endobj
+
+155 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Combinational_Logic/screenshots/truth_table/03_Single_Bit_MUX_Truth_Table.txt)>>/Rect[136.518 688.8898 206.529 699.8898]/BS<</W 0>>/Subtype/Link/NM(fitz-L1)>>
+endobj
+
+157 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Combinational_Logic/screenshots/diagrams/03_Single_Bit_MUX_Diagram.png)>>/Rect[43 669.8898 552.2756 681.8898]/BS<</W 0>>/Subtype/Link/NM(fitz-L2)>>
+endobj
+
+158 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Combinational_Logic/screenshots/waveforms/03_Single_Bit_MUX_Waveform.png)>>/Rect[43 258.3363 552.2756 270.3363]/BS<</W 0>>/Subtype/Link/NM(fitz-L3)>>
+endobj
+
+159 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Combinational_Logic/programs/04_Vector_MUX.tlv)>>/Rect[43 688.8898 119.518 699.8898]/BS<</W 0>>/Subtype/Link/NM(fitz-L0)>>
+endobj
+
+160 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Combinational_Logic/screenshots/truth_table/04_Vector_MUX_Truth_Table.txt)>>/Rect[136.518 688.8898 206.529 699.8898]/BS<</W 0>>/Subtype/Link/NM(fitz-L1)>>
+endobj
+
+162 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Combinational_Logic/screenshots/diagrams/04_Vector_MUX_Diagram.png)>>/Rect[43 669.8898 552.2756 681.8898]/BS<</W 0>>/Subtype/Link/NM(fitz-L2)>>
+endobj
+
+163 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Combinational_Logic/screenshots/waveforms/04_Vector_MUX_Waveform.png)>>/Rect[43 267.32838 552.2756 279.32838]/BS<</W 0>>/Subtype/Link/NM(fitz-L3)>>
+endobj
+
+164 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Combinational_Logic/programs/05_Half_Adder.tlv)>>/Rect[43 675.3898 119.518 686.3898]/BS<</W 0>>/Subtype/Link/NM(fitz-L0)>>
+endobj
+
+165 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Combinational_Logic/screenshots/truth_table/05_Half_Adder_Truth_Table.txt)>>/Rect[136.518 675.3898 206.529 686.3898]/BS<</W 0>>/Subtype/Link/NM(fitz-L1)>>
+endobj
+
+167 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Combinational_Logic/screenshots/diagrams/05_Half_Adder_Diagram.png)>>/Rect[43 656.3898 552.2756 668.3898]/BS<</W 0>>/Subtype/Link/NM(fitz-L2)>>
+endobj
+
+168 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Combinational_Logic/screenshots/waveforms/05_Half_Adder_Waveform.png)>>/Rect[43 269.79347 552.2756 281.79347]/BS<</W 0>>/Subtype/Link/NM(fitz-L3)>>
+endobj
+
+169 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Combinational_Logic/programs/06_Full_Adder.tlv)>>/Rect[43 688.8898 119.518 699.8898]/BS<</W 0>>/Subtype/Link/NM(fitz-L0)>>
+endobj
+
+170 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Combinational_Logic/screenshots/truth_table/06_Full_Adder_Truth_Table.txt)>>/Rect[136.518 688.8898 206.529 699.8898]/BS<</W 0>>/Subtype/Link/NM(fitz-L1)>>
+endobj
+
+172 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Combinational_Logic/screenshots/diagrams/06_Full_Adder_Diagram.png)>>/Rect[43 669.8898 552.2756 681.8898]/BS<</W 0>>/Subtype/Link/NM(fitz-L2)>>
+endobj
+
+173 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Combinational_Logic/screenshots/waveforms/06_Full_Adder_Waveform.png)>>/Rect[43 271.93714 552.2756 283.93714]/BS<</W 0>>/Subtype/Link/NM(fitz-L3)>>
+endobj
+
+174 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Combinational_Logic/programs/07_Combinational_Calculator.tlv)>>/Rect[43 675.3898 119.518 686.3898]/BS<</W 0>>/Subtype/Link/NM(fitz-L0)>>
+endobj
+
+175 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Combinational_Logic/screenshots/truth_table/07_Combinational_Calculator_Truth_Table.txt)>>/Rect[136.518 675.3898 206.529 686.3898]/BS<</W 0>>/Subtype/Link/NM(fitz-L1)>>
+endobj
+
+177 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Combinational_Logic/screenshots/diagrams/07_Combinational_Calculator_Diagram.png)>>/Rect[43 656.3898 552.2756 668.3898]/BS<</W 0>>/Subtype/Link/NM(fitz-L2)>>
+endobj
+
+178 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Combinational_Logic/screenshots/waveforms/07_Combinational_Calculator_Waveform.png)>>/Rect[43 310.0467 552.2756 322.0467]/BS<</W 0>>/Subtype/Link/NM(fitz-L3)>>
+endobj
+
+179 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Sequential_Logic/programs/08_Up_Down_Counter.tlv)>>/Rect[43 675.3898 119.518 686.3898]/BS<</W 0>>/Subtype/Link/NM(fitz-L0)>>
+endobj
+
+180 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Sequential_Logic/screenshots/truth_table/08_Up_Down_Counter_Truth_Table.txt)>>/Rect[136.518 675.3898 206.529 686.3898]/BS<</W 0>>/Subtype/Link/NM(fitz-L1)>>
+endobj
+
+182 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Sequential_Logic/screenshots/diagrams/08_Up_Down_Counter_Diagram.png)>>/Rect[43 656.3898 552.2756 668.3898]/BS<</W 0>>/Subtype/Link/NM(fitz-L2)>>
+endobj
+
+183 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Sequential_Logic/screenshots/waveforms/08_Up_Down_Counter_Waveform.png)>>/Rect[43 249.41333 552.2756 261.41334]/BS<</W 0>>/Subtype/Link/NM(fitz-L3)>>
+endobj
+
+184 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Sequential_Logic/programs/09_D_Flip_Flop.tlv)>>/Rect[43 675.3898 119.518 686.3898]/BS<</W 0>>/Subtype/Link/NM(fitz-L0)>>
+endobj
+
+185 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Sequential_Logic/screenshots/truth_table/09_D_Flip_Flop_Truth_Table.txt)>>/Rect[136.518 675.3898 206.529 686.3898]/BS<</W 0>>/Subtype/Link/NM(fitz-L1)>>
+endobj
+
+187 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Sequential_Logic/screenshots/diagrams/09_D_Flip_Flop_Diagram.png)>>/Rect[43 656.3898 552.2756 668.3898]/BS<</W 0>>/Subtype/Link/NM(fitz-L2)>>
+endobj
+
+188 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Sequential_Logic/screenshots/waveforms/09_D_Flip_Flop_Waveform.png)>>/Rect[43 262.6648 552.2756 274.6648]/BS<</W 0>>/Subtype/Link/NM(fitz-L3)>>
+endobj
+
+189 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Sequential_Logic/programs/10_Accumulator.tlv)>>/Rect[43 675.3898 119.518 686.3898]/BS<</W 0>>/Subtype/Link/NM(fitz-L0)>>
+endobj
+
+190 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Sequential_Logic/screenshots/truth_table/10_Accumulator_Truth_Table.txt)>>/Rect[136.518 675.3898 206.529 686.3898]/BS<</W 0>>/Subtype/Link/NM(fitz-L1)>>
+endobj
+
+192 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Sequential_Logic/screenshots/diagrams/10_Accumulator_Diagram.png)>>/Rect[43 656.3898 552.2756 668.3898]/BS<</W 0>>/Subtype/Link/NM(fitz-L2)>>
+endobj
+
+193 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Sequential_Logic/screenshots/waveforms/10_Accumulator_Waveform.png)>>/Rect[43 263.8996 552.2756 275.8996]/BS<</W 0>>/Subtype/Link/NM(fitz-L3)>>
+endobj
+
+194 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Sequential_Logic/programs/11_Sequential_Calculator.tlv)>>/Rect[43 661.8898 119.518 672.8898]/BS<</W 0>>/Subtype/Link/NM(fitz-L0)>>
+endobj
+
+195 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Sequential_Logic/screenshots/truth_table/11_Sequential_Calculator_Truth_Table.txt)>>/Rect[136.518 661.8898 206.529 672.8898]/BS<</W 0>>/Subtype/Link/NM(fitz-L1)>>
+endobj
+
+197 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Sequential_Logic/screenshots/diagrams/11_Sequential_Calculator_Diagram.png)>>/Rect[43 642.8898 552.2756 654.8898]/BS<</W 0>>/Subtype/Link/NM(fitz-L2)>>
+endobj
+
+198 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Sequential_Logic/screenshots/waveforms/11_Sequential_Calculator_Waveform.png)>>/Rect[43 339 552.2756 351]/BS<</W 0>>/Subtype/Link/NM(fitz-L3)>>
+endobj
+
+199 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Pipelined_Logic/programs/12_Pipelined_Arithmetic.tlv)>>/Rect[43 661.8898 119.518 672.8898]/BS<</W 0>>/Subtype/Link/NM(fitz-L0)>>
+endobj
+
+200 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Pipelined_Logic/screenshots/truth_table/12_Pipelined_Arithmetic_Truth_Table.txt)>>/Rect[136.518 661.8898 206.529 672.8898]/BS<</W 0>>/Subtype/Link/NM(fitz-L1)>>
+endobj
+
+202 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Pipelined_Logic/screenshots/diagrams/12_Pipelined_Arithmetic_Diagram.png)>>/Rect[43 642.8898 552.2756 654.8898]/BS<</W 0>>/Subtype/Link/NM(fitz-L2)>>
+endobj
+
+203 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Pipelined_Logic/screenshots/waveforms/12_Pipelined_Arithmetic_Waveform.png)>>/Rect[43 301.1916 552.2756 313.1916]/BS<</W 0>>/Subtype/Link/NM(fitz-L3)>>
+endobj
+
+204 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Pipelined_Logic/programs/13_Pipelined_Error_Conditions.tlv)>>/Rect[43 648.3898 119.518 659.3898]/BS<</W 0>>/Subtype/Link/NM(fitz-L0)>>
+endobj
+
+205 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Pipelined_Logic/screenshots/truth_table/13_Pipelined_Error_Conditions_Truth_Table.txt)>>/Rect[136.518 648.3898 206.529 659.3898]/BS<</W 0>>/Subtype/Link/NM(fitz-L1)>>
+endobj
+
+207 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Pipelined_Logic/screenshots/diagrams/13_Pipelined_Error_Conditions_Diagram.png)>>/Rect[43 629.3898 552.2756 641.3898]/BS<</W 0>>/Subtype/Link/NM(fitz-L2)>>
+endobj
+
+208 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Pipelined_Logic/screenshots/waveforms/13_Pipelined_Error_Conditions_Waveform.png)>>/Rect[43 315.9948 552.2756 327.9948]/BS<</W 0>>/Subtype/Link/NM(fitz-L3)>>
+endobj
+
+209 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Pipelined_Logic/programs/14_Two_Cycle_Calculator.tlv)>>/Rect[43 634.8898 119.518 645.8898]/BS<</W 0>>/Subtype/Link/NM(fitz-L0)>>
+endobj
+
+210 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Pipelined_Logic/screenshots/truth_table/14_Two_Cycle_Calculator_Truth_Table.txt)>>/Rect[136.518 634.8898 206.529 645.8898]/BS<</W 0>>/Subtype/Link/NM(fitz-L1)>>
+endobj
+
+212 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Pipelined_Logic/screenshots/diagrams/14_Two_Cycle_Calculator_Diagram.png)>>/Rect[43 615.8898 552.2756 627.8898]/BS<</W 0>>/Subtype/Link/NM(fitz-L2)>>
+endobj
+
+213 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Pipelined_Logic/screenshots/waveforms/14_Two_Cycle_Calculator_Waveform.png)>>/Rect[43 339 552.2756 351]/BS<</W 0>>/Subtype/Link/NM(fitz-L3)>>
+endobj
+
+214 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Validity/programs/15_Validity_Based_Logic.tlv)>>/Rect[43 661.8898 119.518 672.8898]/BS<</W 0>>/Subtype/Link/NM(fitz-L0)>>
+endobj
+
+215 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Validity/screenshots/truth_table/15_Validity_Based_Logic_Truth_Table.txt)>>/Rect[136.518 661.8898 206.529 672.8898]/BS<</W 0>>/Subtype/Link/NM(fitz-L1)>>
+endobj
+
+217 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Validity/screenshots/diagrams/15_Validity_Based_Logic_Diagram.png)>>/Rect[43 642.8898 552.2756 654.8898]/BS<</W 0>>/Subtype/Link/NM(fitz-L2)>>
+endobj
+
+218 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Validity/screenshots/waveforms/15_Validity_Based_Logic_Waveform.png)>>/Rect[43 287.0739 552.2756 299.0739]/BS<</W 0>>/Subtype/Link/NM(fitz-L3)>>
+endobj
+
+219 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Validity/programs/16_Validity_Total_Distance.tlv)>>/Rect[43 661.8898 119.518 672.8898]/BS<</W 0>>/Subtype/Link/NM(fitz-L0)>>
+endobj
+
+220 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Validity/screenshots/truth_table/16_Validity_Total_Distance_Truth_Table.txt)>>/Rect[136.518 661.8898 206.529 672.8898]/BS<</W 0>>/Subtype/Link/NM(fitz-L1)>>
+endobj
+
+222 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Validity/screenshots/diagrams/16_Validity_Total_Distance_Diagram.png)>>/Rect[43 642.8898 552.2756 654.8898]/BS<</W 0>>/Subtype/Link/NM(fitz-L2)>>
+endobj
+
+223 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Validity/screenshots/waveforms/16_Validity_Total_Distance_Waveform.png)>>/Rect[43 315.9948 552.2756 327.9948]/BS<</W 0>>/Subtype/Link/NM(fitz-L3)>>
+endobj
+
+224 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Validity/programs/17_Two_Cycle_Calculator_With_Validity.tlv)>>/Rect[43 648.3898 119.518 659.3898]/BS<</W 0>>/Subtype/Link/NM(fitz-L0)>>
+endobj
+
+225 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Validity/screenshots/truth_table/17_Two_Cycle_Calculator_With_Validity_Truth_Table.txt)>>/Rect[136.518 648.3898 206.529 659.3898]/BS<</W 0>>/Subtype/Link/NM(fitz-L1)>>
+endobj
+
+227 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Validity/screenshots/diagrams/17_Two_Cycle_Calculator_With_Validity_Diagram.png)>>/Rect[43 629.3898 552.2756 641.3898]/BS<</W 0>>/Subtype/Link/NM(fitz-L2)>>
+endobj
+
+228 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Validity/screenshots/waveforms/17_Two_Cycle_Calculator_With_Validity_Waveform.png)>>/Rect[43 339 552.2756 351]/BS<</W 0>>/Subtype/Link/NM(fitz-L3)>>
+endobj
+
+229 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Validity/programs/18_Calculator_Single_Value_Memory.tlv)>>/Rect[43 634.8898 119.518 645.8898]/BS<</W 0>>/Subtype/Link/NM(fitz-L0)>>
+endobj
+
+230 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Validity/screenshots/truth_table/18_Calculator_Single_Value_Memory_Truth_Table.txt)>>/Rect[136.518 634.8898 206.529 645.8898]/BS<</W 0>>/Subtype/Link/NM(fitz-L1)>>
+endobj
+
+232 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Validity/screenshots/diagrams/18_Calculator_Single_Value_Memory_Diagram.png)>>/Rect[43 615.8898 552.2756 627.8898]/BS<</W 0>>/Subtype/Link/NM(fitz-L2)>>
+endobj
+
+233 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/Validity/screenshots/waveforms/18_Calculator_Single_Value_Memory_Waveform.png)>>/Rect[43 339 552.2756 351]/BS<</W 0>>/Subtype/Link/NM(fitz-L3)>>
+endobj
+
+235 0 obj
+<</A<</S/URI/URI(https://github.com/Sangathram/RISC_V_WORKSHOP/blob/main/part1_riscv/Day_3/README.md)>>/Rect[43 257.38978 189.17 269.38978]/BS<</W 0>>/Subtype/Link/NM(fitz-L0)>>
+endobj
+
+xref
+143 3
+0004712940 00000 n 
+0004713136 00000 n 
+0004713369 00000 n 
+147 4
+0004713634 00000 n 
+0004713888 00000 n 
+0004714144 00000 n 
+0004714381 00000 n 
+152 4
+0004714650 00000 n 
+0004714908 00000 n 
+0004715169 00000 n 
+0004715405 00000 n 
+157 4
+0004715673 00000 n 
+0004715930 00000 n 
+0004716189 00000 n 
+0004716421 00000 n 
+162 4
+0004716685 00000 n 
+0004716938 00000 n 
+0004717195 00000 n 
+0004717427 00000 n 
+167 4
+0004717691 00000 n 
+0004717944 00000 n 
+0004718201 00000 n 
+0004718433 00000 n 
+172 4
+0004718697 00000 n 
+0004718950 00000 n 
+0004719207 00000 n 
+0004719453 00000 n 
+177 4
+0004719731 00000 n 
+0004719998 00000 n 
+0004720267 00000 n 
+0004720501 00000 n 
+182 4
+0004720767 00000 n 
+0004721022 00000 n 
+0004721281 00000 n 
+0004721511 00000 n 
+187 4
+0004721773 00000 n 
+0004722024 00000 n 
+0004722277 00000 n 
+0004722507 00000 n 
+192 4
+0004722769 00000 n 
+0004723020 00000 n 
+0004723273 00000 n 
+0004723513 00000 n 
+197 4
+0004723785 00000 n 
+0004724046 00000 n 
+0004724299 00000 n 
+0004724537 00000 n 
+202 4
+0004724807 00000 n 
+0004725066 00000 n 
+0004725327 00000 n 
+0004725571 00000 n 
+207 4
+0004725847 00000 n 
+0004726112 00000 n 
+0004726379 00000 n 
+0004726617 00000 n 
+212 4
+0004726887 00000 n 
+0004727146 00000 n 
+0004727397 00000 n 
+0004727628 00000 n 
+217 4
+0004727891 00000 n 
+0004728143 00000 n 
+0004728397 00000 n 
+0004728631 00000 n 
+222 4
+0004728897 00000 n 
+0004729152 00000 n 
+0004729409 00000 n 
+0004729654 00000 n 
+227 4
+0004729931 00000 n 
+0004730197 00000 n 
+0004730455 00000 n 
+0004730696 00000 n 
+232 2
+0004730969 00000 n 
+0004731231 00000 n 
+235 1
+0004731485 00000 n 
+
+trailer
+<</Size 263/Info 238 0 R/Root 1 0 R/ID[<C382C2BBC2B34FC3AD151AC3951F7EC2><7EC7CF3B69E1F6815B0A1CB6349A8608>]/Prev 4707524>>
+startxref
+4731681
+%%EOF
