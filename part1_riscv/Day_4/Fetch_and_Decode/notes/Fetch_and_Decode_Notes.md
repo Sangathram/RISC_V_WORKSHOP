@@ -34,3 +34,11 @@ Actual source and type flags flow into immediate decoding. The waveform visibly 
 ## Practical 04 — Instruction fields
 
 The register fields are rs1 = instruction[19:15], rs2 = instruction[24:20], rd = instruction[11:7]. funct3 is instruction[14:12]; R-format funct7 is instruction[31:25]. Format-specific validity distinguishes register fields from bits that encode immediates. Invalid fields are shown as zero with their respective valid flag low. Semantic control and supported-operation detection are handled in the following lab.
+
+### Practical 04 observation
+
+The supplied waveform shows decoded source/destination registers and function code. Makerchip uses hex register indices: A=10, C=12, D=13, E=14. BLT has funct3=4 and no destination register. I-type does not have an rs2 operand in this program. R-format funct7 is zero for ADD.
+
+## Practical 05 — Individual instructions
+
+The starter program requires three operations: ADD (opcode 0x33, funct3 0, funct7 0), ADDI (opcode 0x13, funct3 0), and BLT (opcode 0x63, funct3 4). The individual decode flags combine the format classification and instruction fields; supported_instr is their OR. The flags are gated by instruction validity through the format flags. This deliberately implements a small subset suitable for the supplied program, not a full RV32I decoder.

@@ -1,0 +1,19 @@
+PRACTICAL 05 — INDIVIDUAL INSTRUCTION DECODING
+Expected results (theoretical; simulation pending)
+
+ INDEX  INSTRUCTION    IS_ADD  IS_ADDI  IS_BLT  SUPPORTED
+   0       ADD           1        0        0        1
+   1       ADD           1        0        0        1
+   2       ADDI          0        1        0        1
+   3       ADD           1        0        0        1
+   4       ADD           1        0        0        1
+   5       ADDI          0        1        0        1
+   6       BLT           0        0        1        1
+   7       ADD           1        0        0        1
+
+ADD:  opcode 0x33, funct3 0, funct7 0.
+ADDI: opcode 0x13, funct3 0.
+BLT:  opcode 0x63, funct3 4.
+The three signals are mutually exclusive.
+All flags clear when the instruction-memory read is disabled.
+This is a three-instruction subset, not a full RV32I decoder.
