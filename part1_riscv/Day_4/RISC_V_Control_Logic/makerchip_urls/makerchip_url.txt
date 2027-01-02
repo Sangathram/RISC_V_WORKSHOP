@@ -1,1 +1,2 @@
-# Pending simulation.
+06 — Register File Read: https://www.makerchip.com/v244/ide/~0mZfKcyN/p-06oc1g
+# 07 — ALU Operations: pending simulation.

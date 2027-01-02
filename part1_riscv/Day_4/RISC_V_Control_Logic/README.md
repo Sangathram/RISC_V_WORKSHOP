@@ -1,11 +1,11 @@
 # RISC-V Control Logic
 
-**Status:** In progress; all five fetch/decode checkpoints are documented, and the register file read lab is prepared.
+**Status:** In progress; register-file read captures are saved, and ALU operations are prepared.
 
 | Practical | Topic | Status |
 | --- | --- | --- |
-| 06 | Register file read | [Code](programs/06_Register_File_Read.tlv) · [Expected table TXT](screenshots/truth_table/06_Register_File_Read_Truth_Table.txt) · [PNG](screenshots/truth_table/06_Register_File_Read_Truth_Table.png); simulation pending |
-| 07 | ALU operations | Pending |
+| 06 | Register file read | Captured — [Code](programs/06_Register_File_Read.tlv) · [Table](screenshots/truth_table/06_Register_File_Read_Truth_Table.txt) · [Diagram](screenshots/diagrams/06_Register_File_Read_Diagram.png) · [Waveform](screenshots/waveforms/06_Register_File_Read_Waveform.png) · [Makerchip](https://www.makerchip.com/v244/ide/~0mZfKcyN/p-06oc1g) (second port below viewport) |
+| 07 | ALU operations | [Code](programs/07_ALU_Operations.tlv) · [Expected table TXT](screenshots/truth_table/07_ALU_Operations_Truth_Table.txt) · [PNG](screenshots/truth_table/07_ALU_Operations_Truth_Table.png); simulation pending |
 | 08 | Register file write-back | Pending |
 | 09 | Array / register file concepts | Pending |
 | 10 | Branch control and CPU completion | Pending |
@@ -18,3 +18,7 @@ The eight lessons in the course include theory and implementation activities; th
 ## Practical 06 — Register file read
 
 The `m4+rf(@1,@1)` macro implements a 32-entry register file with two read ports and one write port. The workshop macro initializes register xN to its register index N during reset (x0 = 0). In this lab writes are disabled. Verify the decoded read addresses, read-enables and source values; the outputs show initial register contents rather than the executed program. Load the full incremental [06 source](programs/06_Register_File_Read.tlv) and capture the actual diagram, waveform and saved project URL.
+
+## Practical 07 — ALU operations
+
+Load the cumulative [07_ALU_Operations.tlv](programs/07_ALU_Operations.tlv). Inspect alu_op1, alu_op2, result, result_valid and branch_cond. The register-file write port is disabled: this checkpoint tests only computation using initialized register contents. BLT produces a comparison, not a destination value or PC redirect. Scroll the waveform to show the lower operand and result rows.
