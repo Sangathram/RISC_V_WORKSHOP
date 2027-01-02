@@ -1,0 +1,18 @@
+PRACTICAL 08 — REGISTER FILE WRITE-BACK
+Expected results (theoretical; simulation pending)
+
+ INDEX  INSTR  WRITE EN  DEST (HEX)  WRITE DATA (HEX)
+   0    ADD       1          A           00000000
+   1    ADD       1          E           00000000
+   2    ADDI      1          C           0000000A
+   3    ADD       1          D           00000000
+   4    ADD       1          E           00000000
+   5    ADDI      1          D           00000001
+   6    BLT       0          0           00000000
+   7    ADD       1          A           00000000
+
+x10=0, x12=10, x13=1, x14=0 after one sequential pass.
+Writes affect later operand reads in the same-stage macro.
+BLT now compares 1 < 10, so branch_cond is expected high.
+PC still advances sequentially; the loop is not executed yet.
+The final sum 45 is NOT expected until branch redirection.
