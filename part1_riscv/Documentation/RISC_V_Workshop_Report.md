@@ -1,12 +1,12 @@
-# RISC-V Workshop — Combined Day 1–3 Technical Report
+# RISC-V Workshop — Combined Day 1–4 Technical Report
 
 **Participant:** B. Sangathram  
 **Institution:** Anurag University  
 **Department:** Electronics and Communication Engineering  
 **Training platform:** VLSI System Design (VSD)  
-**Updated:** 30 December 2026
+**Updated:** 2 January 2027
 
-[Full illustrated PDF (43 pages)](RISC_V_Workshop_Report.pdf) · [Documentation index](README.md) · [Repository overview](../README.md)
+[Illustrated Days 1–3 PDF (43 pages)](RISC_V_Workshop_Report.pdf) · [Documentation index](README.md) · [Repository overview](../README.md)
 
 ## Objective and tools
 
@@ -227,9 +227,51 @@ The bonus hierarchy concept introduces nested scopes and replicated design struc
 
 To reproduce: open the linked project or load its TLV code in Makerchip, compile and simulate, inspect the diagram and waveform, align stages and compare against the expected table. Saved Makerchip URLs are participant-supplied and depend on the platform's availability.
 
+## Day 4 — Basic RISC-V CPU microarchitecture
+
+Day 4 develops a basic TL-Verilog CPU from the MYTH workshop starter program. The sample implementation supports ADD, ADDI and BLT, classifies instruction formats, and decodes their immediate and register fields; it is not a full RV32I ISA implementation. The instruction memory contains eight 32-bit words and the 32-entry register-file macro provides two read ports and one write port.
+
+[Introduction](../Day_4/Introduction/README.md) · [Fetch & decode](../Day_4/Fetch_and_Decode/README.md) · [Control logic](../Day_4/RISC_V_Control_Logic/README.md)
+
+| Practical | Learning objective |
+| --- | --- |
+| 01 | Program counter and instruction fetch |
+| 02 | Instruction-type decode |
+| 03 | Immediate decode |
+| 04 | Instruction field decode |
+| 05 | Individual instruction decode |
+| 06 | Register file read |
+| 07 | ALU and signed comparison |
+| 08 | Register-file write-back |
+| 09 | Register array and selected aliases |
+| 10 | Branch feedback and loop control |
+| 11 | Final sample-program self-check |
+
+### CPU design and verification
+
+The ALU adds either two register values or a register and immediate. The register write-back path only enables valid arithmetic destination registers and excludes x0. BLT compares signed operands and has no register result. The PC is updated from the prior instruction's completed branch decision in the same execution stage. A taken BLT at byte PC 24 redirects to byte PC 16; the program stops fetching at PC 32.
+
+The instruction-level expected outcome is 35 supported instructions, 10 BLT instructions and 9 taken branches. The loop adds 0 through 9, equivalent to the sum from 1 through 9, giving 45 (0x2D). The final self-check compares the sum, expected register state and three execution counts, with failure on incorrect terminal state or timeout.
+
+| Final check | Expected | Visible observation |
+| --- | --- | --- |
+| x14 accumulated sum | 45 (0x2D) | 0x2D |
+| x13 counter | 10 (0xA) | 0xA |
+| x12 limit | 10 (0xA) | 0xA |
+| x0 | 0 | 0 |
+| BLT instructions | 10 | 0xA |
+| Taken branches | 9 | 9 |
+| x10 final result | 45 (0x2D) | Final copy outside screenshot |
+| Supported instructions | 35 (0x23) | Terminal count outside screenshot |
+| Terminal self-check | PASS | Awaiting terminal waveform/log |
+
+[Final TL-Verilog source](../Day_4/RISC_V_Control_Logic/programs/11_Final_CPU_Simulation_Verification.tlv) · [Expected table](../Day_4/RISC_V_Control_Logic/screenshots/truth_table/11_Final_CPU_Simulation_Verification_Truth_Table.txt) · [Final diagram](../Day_4/RISC_V_Control_Logic/screenshots/diagrams/11_Final_CPU_Simulation_Verification_Diagram.png) · [Check waveform](../Day_4/RISC_V_Control_Logic/screenshots/waveforms/11_Final_CPU_Simulation_Verification_Waveform.png) · [Register waveform](../Day_4/RISC_V_Control_Logic/screenshots/waveforms/11_Final_CPU_Simulation_Verification_Waveform_Registers.png) · [Makerchip project](https://www.makerchip.com/v244/ide/~0mZfKcyN/p-0jQc3L)
+
+All 11 agreed practicals have actual diagram and waveform captures, with theoretical expected tables and supplied Makerchip URLs. Some signal rows in earlier captures are below the viewport; the final arithmetic accumulation is directly observed, while final x10 and terminal PASS evidence are pending. This demonstration does not constitute full RV32I or formal verification.
+
 ## Conclusion and next step
 
-Day 1 covered RISC-V compilation and ISA simulation. Day 2 connected C/assembly and ABI to RTL CPU verification, with recorded expected and actual result 45 (PASS). Day 3 documented all 18 agreed digital logic practicals, progressing from Boolean logic through state, pipeline alignment, validity gating and memory feedback. Day 4 is the next planned study topic and is not included in this report.
+Day 1 covered RISC-V compilation and ISA simulation. Day 2 connected C/assembly and ABI to RTL CPU verification, with recorded expected and actual result 45 (PASS). Day 3 documented all 18 agreed digital logic practicals, progressing from Boolean logic through state, pipeline alignment, validity gating and memory feedback. Day 4 documents all 11 basic CPU practicals and the observed accumulated sum of 45 (0x2D); terminal self-check evidence remains pending.
 
 ## References
 

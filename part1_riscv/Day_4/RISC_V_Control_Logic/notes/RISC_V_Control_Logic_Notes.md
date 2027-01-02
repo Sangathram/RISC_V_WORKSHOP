@@ -62,3 +62,7 @@ The waveform shows nine branch_cond pulses with repeated target 0x10; the final 
 - The final state is evaluated after PC reaches 0x20 and the last write has completed.
 - The sum, five register values and the three counters are compared with expected values. Success is conditional on all checks; an incorrect terminal state or a timeout triggers failure instead.
 - The self-check proves only this sample program on the implemented three-instruction subset. Actual waveform and simulation log are required to claim it passed.
+
+### Practical 11 observation
+
+The register waveform directly shows x14's cumulative sum reaching 0x2D (45). The counter x13 reaches 0xA and the check counters show 10 BLTs and 9 taken branches. The captures end just before the final x10 copy and check_pass transition; the final self-check and terminal log need one more capture. All eleven planned practicals now have diagram/waveform evidence, with the stated verification limitation.

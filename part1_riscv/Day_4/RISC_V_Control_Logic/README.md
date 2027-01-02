@@ -1,6 +1,6 @@
 # RISC-V Control Logic
 
-**Status:** In progress; register-file read, ALU, write-back, register-file array and branch control captures are saved; final self-check is prepared.
+**Status:** In progress; register-file read, ALU, write-back, register-file array and branch control captures are saved; final self-check has been run, with accumulated sum 45 visible; terminal PASS evidence is pending.
 
 | Practical | Topic | Status |
 | --- | --- | --- |
@@ -9,7 +9,7 @@
 | 08 | Register file write-back | [Code](programs/08_Register_File_Write_Back.tlv) · [Expected table TXT](screenshots/truth_table/08_Register_File_Write_Back_Truth_Table.txt) · [PNG](screenshots/truth_table/08_Register_File_Write_Back_Truth_Table.png) · [Diagram](screenshots/diagrams/08_Register_File_Write_Back_Diagram.png) · [Waveform](screenshots/waveforms/08_Register_File_Write_Back_Waveform.png) · [Makerchip](https://www.makerchip.com/v244/ide/~0mZfKcyN/p-088czG) — updated operands and taken BLT visible; write-port rows below viewport |
 | 09 | Array / register file concepts | [Code](programs/09_Register_File_Array.tlv) · [Expected table TXT](screenshots/truth_table/09_Register_File_Array_Truth_Table.txt) · [PNG](screenshots/truth_table/09_Register_File_Array_Truth_Table.png) · [Diagram](screenshots/diagrams/09_Register_File_Array_Diagram.png) · [Waveform](screenshots/waveforms/09_Register_File_Array_Waveform.png) · [Makerchip](https://www.makerchip.com/v244/ide/~0mZfKcyN/p-00qcML) — array and aliases in diagram; alias rows below viewport |
 | 10 | Branch control and CPU completion | [Code](programs/10_Branch_Control_CPU_Completion.tlv) · [Expected table TXT](screenshots/truth_table/10_Branch_Control_CPU_Completion_Truth_Table.txt) · [PNG](screenshots/truth_table/10_Branch_Control_CPU_Completion_Truth_Table.png) · [Diagram](screenshots/diagrams/10_Branch_Control_CPU_Completion_Diagram.png) · [Waveform](screenshots/waveforms/10_Branch_Control_CPU_Completion_Waveform.png) · [Makerchip](https://www.makerchip.com/v244/ide/~0mZfKcyN/p-0gYcm2) — loop execution visible; final register rows below viewport |
-| 11 | Complete CPU simulation | [Code](programs/11_Final_CPU_Simulation_Verification.tlv) · [Expected table TXT](screenshots/truth_table/11_Final_CPU_Simulation_Verification_Truth_Table.txt) · [PNG](screenshots/truth_table/11_Final_CPU_Simulation_Verification_Truth_Table.png); simulation pending |
+| 11 | Complete CPU simulation | [Code](programs/11_Final_CPU_Simulation_Verification.tlv) · [Expected table TXT](screenshots/truth_table/11_Final_CPU_Simulation_Verification_Truth_Table.txt) · [PNG](screenshots/truth_table/11_Final_CPU_Simulation_Verification_Truth_Table.png) · [Diagram](screenshots/diagrams/11_Final_CPU_Simulation_Verification_Diagram.png) · [Waveform (checks)](screenshots/waveforms/11_Final_CPU_Simulation_Verification_Waveform.png) · [Waveform (registers)](screenshots/waveforms/11_Final_CPU_Simulation_Verification_Waveform_Registers.png) · [Makerchip](https://www.makerchip.com/v244/ide/~0mZfKcyN/p-0jQc3L) — accumulated sum 45 visible; terminal PASS evidence pending |
 
 The eight lessons in the course include theory and implementation activities; the practical numbering is a working grouping based on the syllabus. Final verification will check the actual sum 45 (0x2D), not just elapsed simulation cycles.
 
@@ -54,3 +54,7 @@ The waveform shows nine branch_cond pulses, repeated instruction memory indices 
 ## Practical 11 — Final CPU simulation and verification
 
 Load [11_Final_CPU_Simulation_Verification.tlv](programs/11_Final_CPU_Simulation_Verification.tlv). A simulation-only self-check replaces the elapsed-cycle success flag. It counts valid supported instructions, BLT instructions and taken branches; checks the final register state and program termination; asserts passed only if all expected values match; and asserts failed on incorrect final state or timeout. Inspect check_sum=0x2D, check_instructions=0x23, check_branches=0xA, check_taken=9, check_done=1, check_pass=1 and check_fail=0. These remain expected until successful Makerchip simulation. This is a verification of the supplied ADD/ADDI/BLT program, not full ISA or formal verification.
+
+### Practical 11 observation
+
+The two waveform views show the counter and running sum across the loop. x14 advances through 0, 1, 3, 6, A, F, 15, 1C, 24 and 2D in hexadecimal. x13 reaches A, the taken-branch count reaches 9, and the branch count reaches A. The final copy into x10 and completion checks lie beyond the right edge of both waveform captures; check_pass is still low within the visible interval, which is expected before program completion. The terminal waveform and simulation log have not yet been supplied. The accumulated sum is confirmed; the final self-check pass is not yet confirmed.
